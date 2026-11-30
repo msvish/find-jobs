@@ -15,18 +15,17 @@
    "Strategic Account Manager",
    "Technical Support Engineer"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://uab.taleo.net/careersection/ext/jobsearch.ftl": {
   "company": "University of Alabama",
   "items": [
-   "112000000 Office of Chief Facilities Officer (32)",
+   "112000000 Office of Chief Facilities Officer (31)",
    "114402000 Temporary Services (33)",
-   "310000000 School of Medicine Dean's Office (134)",
-   "340000000 School of Nursing Dean's Office (15)",
-   "992001001 Cooper Green Mercy (17)",
+   "310000000 School of Medicine Dean's Office (136)",
+   "310008400 Comprehensive Cancer Center (17)",
+   "992001001 Cooper Green Mercy (18)",
    "ACADEMIC ADVISOR II",
-   "ADMINISTRATIVE ASSOCIATE",
    "ADVANCED ANALYTICS ENGINEER",
    "Access My Saved Searches",
    "Access my profile",
@@ -39,25 +38,25 @@
    "Are you sure that you want to override it?",
    "BUSINESS OFFICER I",
    "CENTRAL PLANT OPERATOR (4)",
-   "CGM Cooper Green (17)",
+   "CGM Cooper Green",
+   "CGM Cooper Green (18)",
    "CLINICAL RESEARCH COORDINATOR I",
+   "CLINICAL RESEARCH COORDINATOR II",
    "CLINICAL RESEARCH COORDINATOR III",
    "CLINICAL RESEARCH COORDINATOR III (2)",
    "CLINICAL RESEARCH DATA COORDINATOR I",
-   "CLINICAL RESEARCH DATA COORDINATOR II",
-   "CLINICAL RESEARCH NURSE COORDINATOR II",
+   "CLINICAL RESEARCH REGULATORY COORDINATOR I",
    "CLINICAL RESEARCH REGULATORY COORDINATOR II (2)",
    "Cancel",
    "Clear",
-   "Clerical & Administrative (78)",
-   "Clinical Research (42)",
+   "Clerical & Administrative (77)",
+   "Clinical Research (45)",
    "Confirm",
    "Current University Employee Opportunities",
    "DATA SCIENTIST ASSOCIATE",
    "DENTAL ASSISTANT LEAD",
    "DENTAL CLINIC COORDINATOR",
    "DIRECTOR-CLINICAL RESEARCH ADMINISTRATION",
-   "ENVIRONMENTAL SERVICES SPECIALIST-CAMPUS (3)",
    "Facilities (26)",
    "GRANTS ADMINISTRATOR SPECIALIST-SOE",
    "GRANTS ADMINISTRATOR-SOE",
@@ -66,9 +65,10 @@
    "Huntsville Regional Medical Campus (7)",
    "Job Field",
    "Job Openings",
-   "Job Openings 1 - 25 of 334",
+   "Job Openings 1 - 25 of 332",
    "Job Search",
    "Location",
+   "MANAGER-CLINICAL RESEARCH REGULATIONS",
    "Montgomery Regional Medical Campus",
    "Montgomery Regional Medical Campus (1)",
    "Multi-line",
@@ -78,13 +78,15 @@
    "Nov 23, 2026",
    "Nov 24, 2026",
    "Nov 25, 2026",
+   "Nov 30, 2026",
    "Nurse Practitioner or Physician Assistant - Internal Medicine",
    "Organization",
    "PATIENT ACCOUNTS COORDINATOR",
    "PROGRAM ADMINISTRATOR II",
    "Posting Date",
    "Previous",
-   "Professional & Managerial (84)",
+   "Professional & Managerial (83)",
+   "RN - Registered Nurse Supervisor - Specialty Clinics - Cooper Green",
    "RN-Clinic (Temp)",
    "Save Job",
    "Save Job Save Job",
@@ -102,9 +104,9 @@
    "The search name exceeds the maximum length allowed (200).",
    "To improve your search results, remove one or more filters.",
    "UAB Medicine Careers",
-   "UAB Temporary Services (37)",
+   "UAB Temporary Services (36)",
    "University",
-   "University (271)",
+   "University (268)",
    "University Careers",
    "View All Jobs",
    "Welcome. You are not signed in.",
@@ -112,7 +114,7 @@
    "You can also view all available job openings.",
    "You must specify a search query name."
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://secureframe.com/careers?utm_source=6P1Xe3GBV4#jobs": {
   "company": "Secureframe",
@@ -132,7 +134,7 @@
    "Software Engineer, New Grad Engineering \u00b7 Full-time \u00b7 New York, NY View position (opens in new tab)",
    "Staff Software Engineer Engineering \u00b7 Full-time \u00b7 New York, NY View position (opens in new tab)"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://explore.msujobs.msstate.edu/jobs/search": {
   "company": "mmstate",
@@ -337,7 +339,6 @@
    "730100 - Transportation",
    "730100 - Transportation (6 items)",
    "751400 - Campus Landscape (4 items)",
-   "890109 - Athletics - Baseball (1 items)",
    "890119 - Athletics - Sports Medicine (1 items)",
    "890133 - Athletics - Bulldog Club (3 items)",
    "Academic Advisor I, II, or III",
@@ -375,7 +376,7 @@
    "Assistant Regional Coordinator",
    "Assistant Teaching Professor",
    "Associate Professor or Professor and Head",
-   "Athletics - PAT (5 items)",
+   "Athletics - PAT (4 items)",
    "Benton County (2 items)",
    "Biloxi, MS",
    "Biloxi, MS (1 items)",
@@ -388,7 +389,7 @@
    "Department",
    "Desoto County (1 items)",
    "Development and Alumni - EXA (2 items)",
-   "Displaying 1 - 30 of 346 in total",
+   "Displaying 1 - 30 of 345 in total",
    "Division",
    "Division of Finance and Administration - BSA",
    "Division of Finance and Administration - BSA (19 items)",
@@ -423,12 +424,12 @@
    "Madison County",
    "Madison County (4 items)",
    "Main Campus - Starkville, MS",
-   "Main Campus - Starkville, MS (237 items)",
+   "Main Campus - Starkville, MS (236 items)",
    "Meridian Campus - Meridian, MS",
    "Meridian Campus - Meridian, MS (12 items)",
    "Miami, FL (2 items)",
    "Mississippi - Main Campus",
-   "Mississippi - Main Campus (237 items)",
+   "Mississippi - Main Campus (236 items)",
    "Mississippi - Meridian Campus",
    "Mississippi - Meridian Campus (14 items)",
    "Mississippi - Not located on main campus",
@@ -449,7 +450,7 @@
    "Pike County (1 items)",
    "Pontotoc County (1 items)",
    "Professional",
-   "Professional (132 items)",
+   "Professional (131 items)",
    "Program Coordinator - ASSURE",
    "Program Coordinator, OIRE",
    "Provide support to the Area Coordinator to assist with the direction, management, and oversight of one region of the MS LIFT Resource & Referral.",
@@ -457,7 +458,7 @@
    "Raymond, MS (3 items)",
    "Read more",
    "Regular Full-Time 12-month",
-   "Regular Full-Time 12-month (254 items)",
+   "Regular Full-Time 12-month (253 items)",
    "Regular Full-Time 9-month",
    "Regular Full-Time 9-month (49 items)",
    "Rehired Retiree (1 items)",
@@ -495,7 +496,7 @@
    "Warren County (1 items)",
    "We're Hiring!"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://job-boards.greenhouse.io/misfitsmarket?departments%5B%5D=4020779003": {
   "company": "Misfits Market",
@@ -507,7 +508,7 @@
    "There are no jobs that fit these filter criteria",
    "website"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.ashbyhq.com/Cheiron": {
   "company": "Cheiron",
@@ -562,12 +563,12 @@
    "\ud504\ub85c\ub355\ud2b8 \ub514\uc790\uc774\ub108 (\uc11c\uc6b8)",
    "\ud504\ub85c\ub355\ud2b8 \ub514\uc790\uc774\ub108 (\uc11c\uc6b8) Product \u2022 Seoul \u2022 Full time \u2022 On-site"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://www.iru.com/company/careers#open-roles": {
   "company": "Iru",
   "items": [],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://dotlogics.com/careers": {
   "company": "Dotlogics",
@@ -593,7 +594,7 @@
    "You collaborate with senior creatives, engineers, and strategists who share context, challenge your thinking, and help you grow through real projects.",
    "You will work on real business challenges, not throwaway tasks, helping teams grow and fix what is broken, allowing you to see the direct impact of your work."
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.ashbyhq.com/kepler-ai?departmentId=0794cbb8-7fca-48dc-b655-feb8cb73cf13": {
   "company": "Kepler",
@@ -617,7 +618,7 @@
    "Machine Learning Engineer Engineering \u2022 New York City \u2022 Full time \u2022 On-site $200K \u2013 $280K \u2022 Offers Equity",
    "Open Positions (5)"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000": {
   "company": "M&T",
@@ -627,27 +628,27 @@
    "About Us",
    "Clear All (1)",
    "Distinguished AI Engineer",
-   "Distinguished AI Engineer locations Buffalo, NY posted on Posted 9 Days Ago R91876",
+   "Distinguished AI Engineer locations Buffalo, NY posted on Posted 10 Days Ago R91876",
    "Distinguished Engineer - Consumer Technology",
-   "Distinguished Engineer - Consumer Technology locations Buffalo, NY posted on Posted 9 Days Ago R91877",
+   "Distinguished Engineer - Consumer Technology locations Buffalo, NY posted on Posted 10 Days Ago R91877",
    "Follow Us",
-   "Full Stack Software Engineer - Financial Crimes",
-   "Full Stack Software Engineer - Financial Crimes locations Buffalo, NY posted on Posted 10 Days Ago R91281",
+   "Full Stack Senior Software Engineer - .Net/Azure/ AI",
+   "Full Stack Senior Software Engineer - .Net/Azure/ AI locations Wilmington, DE posted on Posted Today R92121",
    "Lead Forward Deployed Engineer - Agentic Engineering",
-   "Lead Forward Deployed Engineer - Agentic Engineering locations Remote, USA posted on Posted 9 Days Ago R91690",
+   "Lead Forward Deployed Engineer - Agentic Engineering locations Remote, USA posted on Posted 10 Days Ago R91690",
    "Lead SRE Engineer",
-   "Lead SRE Engineer locations Wilmington, DE posted on Posted 10 Days Ago R92130",
+   "Lead SRE Engineer locations Wilmington, DE posted on Posted 11 Days Ago R92130",
    "Lead Software Engineer - .Net/Azure",
-   "Lead Software Engineer - .Net/Azure locations Wilmington, DE posted on Posted 9 Days Ago R90791",
+   "Lead Software Engineer - .Net/Azure locations Wilmington, DE posted on Posted 10 Days Ago R90791",
    "Lead Software Engineer - Mainframe",
-   "Lead Software Engineer - Mainframe locations Buffalo, NY posted on Posted 5 Days Ago R87714",
+   "Lead Software Engineer - Mainframe locations Buffalo, NY posted on Posted 6 Days Ago R87714",
    "Lead Solution Engineer \u2013 Snowflake, Azure",
-   "Lead Solution Engineer \u2013 Snowflake, Azure locations Wilmington, DE posted on Posted 9 Days Ago R91835",
+   "Lead Solution Engineer \u2013 Snowflake, Azure locations Wilmington, DE posted on Posted 10 Days Ago R91835",
    "M&T\u2019s Human Capital Report",
    "Principal Software Engineer - Account Opening",
-   "Principal Software Engineer - Account Opening locations Buffalo, NY posted on Posted 11 Days Ago R91688",
+   "Principal Software Engineer - Account Opening locations Buffalo, NY posted on Posted 12 Days Ago R91688",
    "Principal Software Engineer - Mortgage Technology",
-   "Principal Software Engineer - Mortgage Technology locations Buffalo, NY posted on Posted 9 Days Ago R90790",
+   "Principal Software Engineer - Mortgage Technology locations Buffalo, NY posted on Posted 10 Days Ago R90790",
    "R87714",
    "R88163",
    "R89766",
@@ -659,42 +660,42 @@
    "R90800",
    "R90957",
    "R90958",
-   "R91281",
    "R91498",
    "R91688",
    "R91690",
    "R91835",
    "R91876",
    "R91877",
+   "R92121",
    "R92130",
    "R92170",
    "Ready to join our team? Submit your application today!",
    "Senior Full Stack Software Engineer \u2013 AI & Angular",
-   "Senior Full Stack Software Engineer \u2013 AI & Angular locations Buffalo, NY posted on Posted 11 Days Ago R90572",
+   "Senior Full Stack Software Engineer \u2013 AI & Angular locations Buffalo, NY posted on Posted 12 Days Ago R90572",
    "Senior Software Engineer - Oracle Cloud Applications",
-   "Senior Software Engineer - Oracle Cloud Applications locations Buffalo, NY posted on Posted 9 Days Ago R90958",
+   "Senior Software Engineer - Oracle Cloud Applications locations Buffalo, NY posted on Posted 10 Days Ago R90958",
    "Senior Software Engineer - Payments Technology (.NET)",
-   "Senior Software Engineer - Payments Technology (.NET) locations Wilmington, DE posted on Posted 10 Days Ago R92170",
+   "Senior Software Engineer - Payments Technology (.NET) locations Wilmington, DE posted on Posted 11 Days Ago R92170",
    "Senior Software Engineer - Salesforce, Java",
-   "Senior Software Engineer - Salesforce, Java locations Buffalo, NY posted on Posted 9 Days Ago R90800",
+   "Senior Software Engineer - Salesforce, Java locations Buffalo, NY posted on Posted 10 Days Ago R90800",
    "Senior Software Engineer \u2013 Mainframe COBOL, z/OS, CICS, JCL",
-   "Senior Software Engineer \u2013 Mainframe COBOL, z/OS, CICS, JCL locations Buffalo, NY posted on Posted 9 Days Ago R90713",
+   "Senior Software Engineer \u2013 Mainframe COBOL, z/OS, CICS, JCL locations Buffalo, NY posted on Posted 10 Days Ago R90713",
    "Senior/Lead Forward Deployed AI Engineer \u2013 Genesys Cloud",
-   "Senior/Lead Forward Deployed AI Engineer \u2013 Genesys Cloud locations Buffalo, NY posted on Posted 9 Days Ago R91498",
+   "Senior/Lead Forward Deployed AI Engineer \u2013 Genesys Cloud locations Buffalo, NY posted on Posted 10 Days Ago R91498",
    "Skip to main content",
    "Software Development",
    "Software Engineer - .Net / API",
-   "Software Engineer - .Net / API locations Philadelphia, PA posted on Posted 6 Days Ago R88163",
+   "Software Engineer - .Net / API locations Philadelphia, PA posted on Posted 7 Days Ago R88163",
    "Software Engineer - Liquidity Reporting",
-   "Software Engineer - Liquidity Reporting locations Buffalo, NY posted on Posted 9 Days Ago R90364",
+   "Software Engineer - Liquidity Reporting locations Buffalo, NY posted on Posted 10 Days Ago R90364",
    "Software Engineer - Oracle Cloud Applications",
-   "Software Engineer - Oracle Cloud Applications locations Buffalo, NY posted on Posted 9 Days Ago R90957",
+   "Software Engineer - Oracle Cloud Applications locations Buffalo, NY posted on Posted 10 Days Ago R90957",
    "Sr. Software Engineer - .Net Full Stack",
-   "Sr. Software Engineer - .Net Full Stack locations Buffalo, NY posted on Posted 9 Days Ago R89766",
+   "Sr. Software Engineer - .Net Full Stack locations Buffalo, NY posted on Posted 10 Days Ago R89766",
    "careersitesupport@mtb.com",
    "competitive benefits"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.ashbyhq.com/neptune": {
   "company": "Neptune",
@@ -713,31 +714,31 @@
    "Growth \u2022 New York City \u2022 Full time \u2022 On-site",
    "Open Positions (3)"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://ryancompanies.wd5.myworkdayjobs.com/en-US/ryancompanies": {
   "company": "Ryan",
   "items": [
-   "1 - 20 of 243 jobs",
-   "243 JOBS FOUND",
+   "1 - 20 of 259 jobs",
+   "259 JOBS FOUND",
    "About Us",
    "EEO Policy and Reasonable Accommodation Notice",
    "Estimator II",
    "Estimator II - Mission Critical",
-   "Estimator II - Mission Critical locations 2 Locations posted on Posted 24 Days Ago R-101557",
+   "Estimator II - Mission Critical locations 2 Locations posted on Posted 25 Days Ago R-101557",
    "Estimator II locations 6 Locations posted on Posted 30+ Days Ago R-102019",
    "Follow Us",
    "Know your Rights",
    "Maintenance Engineer",
    "Maintenance Engineer II",
-   "Maintenance Engineer II locations Minneapolis posted on Posted 6 Days Ago R-101803",
+   "Maintenance Engineer II locations Minneapolis posted on Posted 7 Days Ago R-101803",
    "Maintenance Engineer locations Chicago posted on Posted 30+ Days Ago R-101923",
    "Maintenance Engineer locations Chicago posted on Posted 30+ Days Ago R-101925",
    "Marketing Manager - Southern Division",
-   "Marketing Manager - Southern Division locations Dallas posted on Posted 6 Days Ago R-102402",
+   "Marketing Manager - Southern Division locations Dallas posted on Posted 7 Days Ago R-102402",
    "Notice to Candidates",
    "Project Coordinator I",
-   "Project Coordinator I locations 2 Locations posted on Posted 18 Days Ago R-102298",
+   "Project Coordinator I locations 2 Locations posted on Posted 19 Days Ago R-102298",
    "Project Engineer",
    "Project Engineer Intern",
    "Project Engineer Intern locations 3 Locations posted on Posted 30+ Days Ago R-101907",
@@ -749,7 +750,7 @@
    "Project Manager II - National Industrial locations 2 Locations posted on Posted 30+ Days Ago R-101707",
    "Project Manager II locations Des Moines posted on Posted 30+ Days Ago R-102164",
    "Pursuit Specialist - Mission Critical Preconstruction",
-   "Pursuit Specialist - Mission Critical Preconstruction locations Minneapolis posted on Posted 6 Days Ago R-102392",
+   "Pursuit Specialist - Mission Critical Preconstruction locations Minneapolis posted on Posted 7 Days Ago R-102392",
    "R-101557",
    "R-101707",
    "R-101731",
@@ -774,17 +775,17 @@
    "Real Estate Coordinator locations 4 Locations posted on Posted 30+ Days Ago R-101922",
    "Real Estate Manager",
    "Real Estate Manager locations Chicago posted on Posted 30+ Days Ago R-101921",
-   "Real Estate Manager locations Des Moines posted on Posted 19 Days Ago R-102226",
+   "Real Estate Manager locations Des Moines posted on Posted 20 Days Ago R-102226",
    "Senior Project Engineer - National Industrial",
    "Senior Project Engineer - National Industrial locations 4 Locations posted on Posted 30+ Days Ago R-101835",
    "Skip to main content",
    "Sr. Manager Digital Marketing",
-   "Sr. Manager Digital Marketing locations 2 Locations posted on Posted 4 Days Ago R-102399",
+   "Sr. Manager Digital Marketing locations 2 Locations posted on Posted 5 Days Ago R-102399",
    "Vice President Asset Management",
-   "Vice President Asset Management locations Chicago Downtown posted on Posted 4 Days Ago R-102461",
+   "Vice President Asset Management locations Chicago Downtown posted on Posted 5 Days Ago R-102461",
    "View your Know your Rights poster"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.ashbyhq.com/paxoslabs": {
   "company": "Paxo Labs",
@@ -811,64 +812,67 @@
    "Smart Contract Engineer",
    "Smart Contract Engineer Engineering \u2022 In-Person or Remote | NYC Preferred \u2022 Full time \u2022 Hybrid"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.universityofcalifornia.edu/site/advancedsearch?keywords=&Campus%5Bcampus_id%5D=&multiple_locations=0&search=": {
   "company": "UCLA",
   "items": [
-   "(CNA) Sr. Nursing Aide - Per Diem - MOP Peri-Op",
-   "(RN) Registered Nurse - MOP Special Procedures",
-   "(RN) Registered Nurse - Per Diem - MOP Peri-Op",
    "(active) page 1",
-   "Assistant Clinical Research Coordinator",
-   "Bed Placement Coordinator CN IV-Capacity Management-PT Night Shift",
+   "ARIA Clinical Program Manager - Pediatrics",
+   "Administrative Coordinator, CAB - Dean's Office",
+   "Administrative Manager, Goldman School of Public Policy (0547U) #90080",
+   "Assistant Clinical Research Coordinator - Ophthalmology",
    "Campuses",
-   "Central Service Tech II",
-   "Endpoint Operations Support Analyst",
+   "Institutional Housestaff Coordinator - Dean's Office",
    "Job Search",
+   "LIMS System Manager",
    "Locations",
+   "Manufacturing Associate (SRA 3) - Dean's Office",
    "Medical Centers",
    "Next",
    "Other",
-   "Patient Transport Technician - Santa Monica (Per Diem)",
-   "Patient Transport Technician 2 (Per Diem)",
    "Scroll to search form",
    "Search Results",
-   "See UCSD Job Bulletin for description",
-   "Share (CNA) Sr. Nursing Aide - Per Diem - MOP Peri-Op by email",
-   "Share (CNA) Sr. Nursing Aide - Per Diem - MOP Peri-Op on Social Media",
-   "Share (RN) Registered Nurse - MOP Special Procedures by email",
-   "Share (RN) Registered Nurse - MOP Special Procedures on Social Media",
-   "Share (RN) Registered Nurse - Per Diem - MOP Peri-Op by email",
-   "Share (RN) Registered Nurse - Per Diem - MOP Peri-Op on Social Media",
-   "Share Assistant Clinical Research Coordinator by email",
-   "Share Assistant Clinical Research Coordinator on Social Media",
-   "Share Bed Placement Coordinator CN IV-Capacity Management-PT Night Shift by email",
-   "Share Bed Placement Coordinator CN IV-Capacity Management-PT Night Shift on Social Media",
-   "Share Central Service Tech II by email",
-   "Share Central Service Tech II on Social Media",
-   "Share Endpoint Operations Support Analyst by email",
-   "Share Endpoint Operations Support Analyst on Social Media",
-   "Share Patient Transport Technician - Santa Monica (Per Diem) by email",
-   "Share Patient Transport Technician - Santa Monica (Per Diem) on Social Media",
-   "Share Patient Transport Technician 2 (Per Diem) by email",
-   "Share Patient Transport Technician 2 (Per Diem) on Social Media",
-   "View full (CNA) Sr. Nursing Aide - Per Diem - MOP Peri-Op job description at",
-   "View full (RN) Registered Nurse - MOP Special Procedures job description at",
-   "View full (RN) Registered Nurse - Per Diem - MOP Peri-Op job description at",
-   "View full Assistant Clinical Research Coordinator job description at",
-   "View full Bed Placement Coordinator CN IV-Capacity Management-PT Night Shift job description at",
-   "View full Central Service Tech II job description at",
-   "View full Endpoint Operations Support Analyst job description at",
-   "View full Patient Transport Technician - Santa Monica (Per Diem) job description at",
-   "View full Patient Transport Technician 2 (Per Diem) job description at",
+   "Share ARIA Clinical Program Manager - Pediatrics by email",
+   "Share ARIA Clinical Program Manager - Pediatrics on Social Media",
+   "Share Administrative Coordinator, CAB - Dean's Office by email",
+   "Share Administrative Coordinator, CAB - Dean's Office on Social Media",
+   "Share Administrative Manager, Goldman School of Public Policy (0547U) #90080 by email",
+   "Share Administrative Manager, Goldman School of Public Policy (0547U) #90080 on Social Media",
+   "Share Assistant Clinical Research Coordinator - Ophthalmology by email",
+   "Share Assistant Clinical Research Coordinator - Ophthalmology on Social Media",
+   "Share Institutional Housestaff Coordinator - Dean's Office by email",
+   "Share Institutional Housestaff Coordinator - Dean's Office on Social Media",
+   "Share LIMS System Manager by email",
+   "Share LIMS System Manager on Social Media",
+   "Share Manufacturing Associate (SRA 3) - Dean's Office by email",
+   "Share Manufacturing Associate (SRA 3) - Dean's Office on Social Media",
+   "Share Staff Research Associate 1 - Hematology/Oncology by email",
+   "Share Staff Research Associate 1 - Hematology/Oncology on Social Media",
+   "Share Staff Research Associate 1, Jules Stein Eye Institute by email",
+   "Share Staff Research Associate 1, Jules Stein Eye Institute on Social Media",
+   "Share Staff Research Associate I, Jules Stein Eye Institute by email",
+   "Share Staff Research Associate I, Jules Stein Eye Institute on Social Media",
+   "Staff Research Associate 1 - Hematology/Oncology",
+   "Staff Research Associate 1, Jules Stein Eye Institute",
+   "Staff Research Associate I, Jules Stein Eye Institute",
+   "View full ARIA Clinical Program Manager - Pediatrics job description at",
+   "View full Administrative Coordinator, CAB - Dean's Office job description at",
+   "View full Administrative Manager, Goldman School of Public Policy (0547U) #90080 job description at",
+   "View full Assistant Clinical Research Coordinator - Ophthalmology job description at",
+   "View full Institutional Housestaff Coordinator - Dean's Office job description at",
+   "View full LIMS System Manager job description at",
+   "View full Manufacturing Associate (SRA 3) - Dean's Office job description at",
+   "View full Staff Research Associate 1 - Hematology/Oncology job description at",
+   "View full Staff Research Associate 1, Jules Stein Eye Institute job description at",
+   "View full Staff Research Associate I, Jules Stein Eye Institute job description at",
    "[ + select multiple locations ]",
    "page 2",
    "page 3",
    "page 4",
    "page 5"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobsportal.ucr.edu/jobs?_gl=1*1pjo8xr*_ga*MTUxNzY4MDMwMC4xNzIxMTg3NjEx*_ga_S8BZQKWST2*MTcyNDc4MDY2My4xMTUuMS4xNzI0NzgxMjYyLjAuMC4w*_gcl_aw*R0NMLjE3MjQxNzEyODguRUFJYUlRb2JDaE1JdTZxRTQ4LVc5d0lWT0NpdEJoMWo2Z1Q1RUFBWUFTQUFFZ0w4c2ZEX0J3RQ..*_gcl_au*ODU4ODYzMDk2LjE3MjQxNzEyODg.*_ga_Z1RGSBHBF7*MTcyNDc4MDY2My4xMTYuMS4xNzI0NzgxMjYyLjAuMC4w": {
   "company": "UC Riverside",
@@ -882,7 +886,7 @@
    "UCR Jobs Search",
    "University of California, Riverside"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://careers.ignitetech.ai/jobs#jobs": {
   "company": "Khoros",
@@ -896,7 +900,7 @@
    "When the alarm fires, you are the first responder \u2014 but by the time you reach it, the AI agents you built and maintain h\u2026",
    "You've built your career looking after enterprise customers, protecting renewals, and turning at-risk accounts into loya\u2026"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://www.wheel.com/careers": {
   "company": "Wheel",
@@ -932,7 +936,7 @@
    "Working at Wheel",
    "info@wheel.com"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.lever.co/artera-2": {
   "company": "Artera",
@@ -991,14 +995,14 @@
    "Strategy & GTM",
    "Strategy & GTM Product Marketing"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://www.twelvelabs.io/careers#joblist": {
   "company": "TwelveLabs",
   "items": [
    "See yourself in one of our open roles."
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.gem.com/unsiloed-ai": {
   "company": "Unsiloed AI",
@@ -1012,7 +1016,7 @@
  "https://phantom.com/careers#open-positions": {
   "company": "Phantom",
   "items": [],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://job-boards.greenhouse.io/lilasciences?departments%5B%5D=4022721009&departments%5B%5D=4011901009": {
   "company": "Lila Sciences",
@@ -1113,7 +1117,7 @@
    "Technical Program Manager, AI Data",
    "Technical Program Manager, AI Data Cambridge, MA USA; San Francisco, CA USA"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://job-boards.greenhouse.io/vacationinc": {
   "company": "Vacation",
@@ -1135,12 +1139,12 @@
    "Senior Director of Operations",
    "Senior Director of Operations Remote"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://www.actively.ai/careers#open-positions": {
   "company": "Actively AI",
   "items": [],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.ashbyhq.com/typesafe-ai?utm_source=QLrx0vq4BW": {
   "company": "Typesafe AI",
@@ -1203,7 +1207,7 @@
    "Visual Designer Design \u2022 San Francisco Office \u2022 Full time \u2022 On-site",
    "We\u2019re an AI lab building intelligence beyond chat: AI designed to work inside software and power real-world automation"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://www.moveworks.com/us/en/company/careers#open-roles": {
   "company": "Move Works",
@@ -1327,7 +1331,7 @@
    "Wien, Austria, Full-time",
    "no results"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.ashbyhq.com/reflectionai": {
   "company": "Reflection",
@@ -1408,18 +1412,16 @@
    "Member of Technical Staff - Pre-Training Infra Pre-Training Infra \u2022 San Francisco, CA; London; New York, NY \u2022 Full time \u2022 On-site",
    "Member of Technical Staff - Pre-Training Pre-Training ML \u2022 San Francisco, CA; London; New York, NY \u2022 Full time \u2022 On-site",
    "Member of Technical Staff - Safety",
-   "Member of Technical Staff - Safety Safety \u2022 San Francisco, CA; London; New York, NY \u2022 Full time \u2022 On-site",
+   "Member of Technical Staff - Safety Safety \u2022 San Francisco, CA; London; New York, NY; Washington, D.C. \u2022 Full time \u2022 On-site",
    "Member of Technical Staff - Shared Services",
    "Member of Technical Staff - Shared Services Foundations \u2022 New York, NY; London; San Francisco, CA \u2022 Full time \u2022 On-site",
    "Member of Technical Staff, Data Flywheel",
    "Member of Technical Staff, Data Flywheel Research \u2022 New York, NY; London; San Francisco, CA \u2022 Full time \u2022 On-site",
    "Member of Technical Staff, Data Ingestion Engineer",
    "Member of Technical Staff, Data Ingestion Engineer Data Acquisition \u2022 San Francisco, CA; London; New York, NY \u2022 Full time \u2022 On-site",
-   "Member of Technical Staff, Pre-Training Data Quality Engineer",
-   "Member of Technical Staff, Pre-Training Data Quality Engineer Data Acquisition \u2022 San Francisco, CA; London; New York, NY \u2022 Full time \u2022 On-site",
    "Member of Technical Staff, Web Crawl Engineer",
    "Member of Technical Staff, Web Crawl Engineer Data Acquisition \u2022 San Francisco, CA \u2022 Full time \u2022 On-site",
-   "Open Positions (41)",
+   "Open Positions (40)",
    "Other",
    "Other \u2022 San Francisco, CA; London; New York, NY \u2022 Full time \u2022 On-site",
    "Our Mission",
@@ -1446,7 +1448,7 @@
    "Research Safety",
    "Research \u2022 New York, NY; London; San Francisco, CA \u2022 Full time \u2022 On-site",
    "Research \u2022 San Francisco, CA; London; New York, NY \u2022 Full time \u2022 On-site",
-   "Safety \u2022 San Francisco, CA; London; New York, NY \u2022 Full time \u2022 On-site",
+   "Safety \u2022 San Francisco, CA; London; New York, NY; Washington, D.C. \u2022 Full time \u2022 On-site",
    "Security",
    "Security Operations Manager",
    "Security Operations Manager Security \u2022 New York, NY \u2022 Full time \u2022 On-site",
@@ -1462,65 +1464,76 @@
    "U.S. Government \u2022 Washington, D.C. \u2022 Full time \u2022 On-site",
    "accommodations@reflection.ai"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn": {
   "company": "University of Rochester",
   "items": [
-   "1 - 20 of 1447 jobs",
-   "1447 JOBS FOUND",
+   "1 - 20 of 1430 jobs",
+   "1430 JOBS FOUND",
    "About Us",
+   "Admin Coordinator III",
+   "Admin Coordinator III locations School of Medicine and Dentistry Room 13276 posted on Posted Today R269332",
+   "Admissions Operations Manager, Simon",
+   "Admissions Operations Manager, Simon locations Schlegel Hall posted on Posted Today R276655",
+   "Ambulatory Proc Tech 1",
+   "Ambulatory Proc Tech 1 locations Strong Memorial Hospital posted on Posted Today R274364",
+   "Ambulatory Tech 1",
+   "Ambulatory Tech 1 locations 140 Canal View Boulevard posted on Posted Today R274681",
+   "Ambulatory Tech 1 locations Ambulatory Care Facility posted on Posted Today R274603",
+   "Ambulatory Tech 1 locations Rochester - NY posted on Posted Today R276027",
+   "Anesthesia Technologist 2",
+   "Anesthesia Technologist 2 locations Strong Memorial Hospital posted on Posted Today R276648",
+   "Human Subject Research Specialist",
+   "Human Subject Research Specialist remote type Hybrid locations Helen Wood Hall posted on Posted Today R276660",
    "If you\u2019re looking for a career in higher education or health care, the University of Rochester may offer the perfect opportunity for your background and goals.",
    "Learn. Discover. Heal. Create.",
-   "R275764",
-   "R276193",
-   "R276200",
-   "R276203",
-   "R276204",
-   "R276205",
-   "R276206",
-   "R276207",
-   "R276208",
-   "R276209",
-   "R276243",
-   "R276246",
-   "R276247",
-   "R276249",
-   "R276252",
-   "R276264",
-   "R276291",
-   "R276292",
-   "R276293",
-   "R276413",
-   "SEIU Cook 1",
-   "SEIU Cook 1 locations Wilson Commons posted on Posted Yesterday R276293",
-   "SEIU Cook Helper",
-   "SEIU Cook Helper locations Eastman School Of Music posted on Posted Yesterday R276193",
-   "SEIU Cook Helper locations Eastman School Of Music posted on Posted Yesterday R276204",
-   "SEIU Cook Helper locations Frederick Douglass posted on Posted Yesterday R276203",
-   "SEIU Cook Helper locations Frederick Douglass posted on Posted Yesterday R276206",
-   "SEIU Cook Helper locations Frederick Douglass posted on Posted Yesterday R276207",
-   "SEIU Cook Helper locations Frederick Douglass posted on Posted Yesterday R276208",
-   "SEIU Cook Helper locations Wilson Commons posted on Posted Yesterday R276209",
-   "SEIU Cook Helper locations Wilson Commons posted on Posted Yesterday R276291",
-   "SEIU Cook Helper locations Wilson Commons posted on Posted Yesterday R276292",
-   "SEIU Environmental Svcs Worker",
-   "SEIU Environmental Svcs Worker locations Rochester - NY posted on Posted Yesterday R276243",
-   "SEIU Environmental Svcs Worker locations Strong Memorial Hospital posted on Posted Yesterday R276246",
-   "SEIU Environmental Svcs Worker locations Strong Memorial Hospital posted on Posted Yesterday R276247",
-   "SEIU Environmental Svcs Worker locations Strong Memorial Hospital posted on Posted Yesterday R276249",
-   "SEIU Environmental Svcs Worker locations Strong Memorial Hospital posted on Posted Yesterday R276252",
-   "SEIU Environmental Svcs Worker locations Strong Memorial Hospital posted on Posted Yesterday R276413",
-   "SEIU Lead Porter - Douglass",
-   "SEIU Lead Porter - Douglass locations Frederick Douglass posted on Posted Yesterday R276200",
-   "SEIU Patient Care Technician",
-   "SEIU Patient Care Technician locations James P. Wilmot Cancer Center posted on Posted Yesterday R276264",
-   "SEIU Patient Care Technician locations Strong Memorial Hospital posted on Posted Yesterday R275764",
-   "SEIU-Cook Helper",
-   "SEIU-Cook Helper locations Danforth Dining Hall posted on Posted Yesterday R276205",
-   "Skip to main content"
+   "Membership &Annual Giv Spec II",
+   "Membership &Annual Giv Spec II locations Memorial Art Gallery posted on Posted Today R276643",
+   "OAR II - Canandaigua (part-time)",
+   "OAR II - Canandaigua (part-time) locations 395 West Street Suite 007 posted on Posted Today R272476",
+   "Outpatient Access Rep II - Interlakes",
+   "Outpatient Access Rep II - Interlakes locations 155 Bellwood Drive posted on Posted Today R275319",
+   "Patient Relations Coordinator IV, ED-1",
+   "Patient Relations Coordinator IV, ED-1 locations Emergency Department posted on Posted Today R273989",
+   "Practice Manager II",
+   "Practice Manager II locations 395 West Street Suite 007 posted on Posted Today R275788",
+   "R269332",
+   "R271101",
+   "R272476",
+   "R273989",
+   "R274364",
+   "R274523",
+   "R274603",
+   "R274681",
+   "R275319",
+   "R275788",
+   "R276027",
+   "R276623",
+   "R276636",
+   "R276639",
+   "R276643",
+   "R276646",
+   "R276647",
+   "R276648",
+   "R276655",
+   "R276660",
+   "Skip to main content",
+   "Sr Accountant",
+   "Sr Accountant locations Rochester - NY posted on Posted Today R274523",
+   "Sr Admissions Specialist",
+   "Sr Admissions Specialist locations Schlegel Hall posted on Posted Today R276639",
+   "Sr Financial Analyst",
+   "Sr Financial Analyst locations 175 Corporate Woods posted on Posted Today R276636",
+   "Sr Financial Analyst locations Meliora posted on Posted Today R271101",
+   "Supervisor, Clinical Support",
+   "Supervisor, Clinical Support locations 211 Bailey Road posted on Posted Today R276647",
+   "Supervisor, Trades",
+   "Supervisor, Trades locations School of Medicine and Dentistry posted on Posted Today R276623",
+   "Teaching Assistant II",
+   "Teaching Assistant II locations Memorial Art Gallery posted on Posted Today R276646"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://litera.wd12.myworkdayjobs.com/en-US/Litera_Careers": {
   "company": "Litera",
@@ -1528,38 +1541,37 @@
    "1 - 20 of 46 jobs",
    "46 JOBS FOUND",
    "AI Composer",
-   "AI Composer locations Denver, CO time type Full time posted on Posted 9 Days Ago R-501468",
+   "AI Composer locations Denver, CO time type Full time posted on Posted 10 Days Ago R-501468",
    "About Us",
    "Associate AI Platform Engineer",
-   "Associate AI Platform Engineer locations Denver, CO time type Full time posted on Posted 12 Days Ago R-501340",
+   "Associate AI Platform Engineer locations Denver, CO time type Full time posted on Posted 13 Days Ago R-501340",
    "Associate, Legal Knowledge Engineering",
-   "Associate, Legal Knowledge Engineering locations 6 Locations time type Full time posted on Posted 6 Days Ago R-501333",
+   "Associate, Legal Knowledge Engineering locations 6 Locations time type Full time posted on Posted 7 Days Ago R-501333",
    "Customer Adoption Manager, Corporate",
-   "Customer Adoption Manager, Corporate locations 3 Locations time type Full time posted on Posted 26 Days Ago R-501432",
+   "Customer Adoption Manager, Corporate locations 3 Locations time type Full time posted on Posted 27 Days Ago R-501432",
    "Customer Adoption Manager, Enterprise",
-   "Customer Adoption Manager, Enterprise locations 3 Locations time type Full time posted on Posted 20 Days Ago R-501430",
-   "Customer Adoption Manager, Large Law",
-   "Customer Adoption Manager, Large Law locations 3 Locations time type Full time posted on Posted 26 Days Ago R-501431",
+   "Customer Adoption Manager, Enterprise locations 3 Locations time type Full time posted on Posted 21 Days Ago R-501430",
    "Data Services Analyst",
-   "Data Services Analyst locations Raleigh, NC time type Full time posted on Posted 11 Days Ago R-501458",
+   "Data Services Analyst locations 3 Locations time type Full time posted on Posted Today R-501459",
+   "Data Services Analyst locations Raleigh, NC time type Full time posted on Posted 12 Days Ago R-501458",
    "Director, Product Operations (Product Operating Model + Leadership)",
-   "Director, Product Operations (Product Operating Model + Leadership) locations 2 Locations time type Full time posted on Posted 10 Days Ago R-501306",
+   "Director, Product Operations (Product Operating Model + Leadership) locations 2 Locations time type Full time posted on Posted 11 Days Ago R-501306",
    "Follow Us",
    "Implementation Consultant",
-   "Implementation Consultant locations 2 Locations time type Full time posted on Posted 11 Days Ago R-501456",
-   "Implementation Consultant locations Raleigh, NC time type Full time posted on Posted 11 Days Ago R-501457",
+   "Implementation Consultant locations 2 Locations time type Full time posted on Posted Today R-501456",
+   "Implementation Consultant locations Raleigh, NC time type Full time posted on Posted Today R-501457",
    "Instructional Design Specialist",
-   "Instructional Design Specialist locations 3 Locations time type Full time posted on Posted 13 Days Ago R-501448",
+   "Instructional Design Specialist locations 3 Locations time type Full time posted on Posted 14 Days Ago R-501448",
    "Legal Product Consultant",
-   "Legal Product Consultant locations 6 Locations time type Full time posted on Posted 5 Days Ago R-501452",
+   "Legal Product Consultant locations 6 Locations time type Full time posted on Posted 6 Days Ago R-501452",
    "Manager, Customer Adoption (Enterprise)",
-   "Manager, Customer Adoption (Enterprise) locations Raleigh, NC time type Full time posted on Posted 5 Days Ago R-501445",
+   "Manager, Customer Adoption (Enterprise) locations Raleigh, NC time type Full time posted on Posted 6 Days Ago R-501445",
    "Manager, Legal Knowledge Engineering",
-   "Manager, Legal Knowledge Engineering locations 6 Locations time type Full time posted on Posted 12 Days Ago R-501370",
+   "Manager, Legal Knowledge Engineering locations 6 Locations time type Full time posted on Posted 13 Days Ago R-501370",
    "Manager, Technical Support",
-   "Manager, Technical Support locations Denver, CO time type Full time posted on Posted 17 Days Ago R-501442",
+   "Manager, Technical Support locations Denver, CO time type Full time posted on Posted 18 Days Ago R-501442",
    "Partner Development Manager",
-   "Partner Development Manager locations Raleigh, NC time type Full time posted on Posted 11 Days Ago R-501453",
+   "Partner Development Manager locations Raleigh, NC time type Full time posted on Posted 12 Days Ago R-501453",
    "R-501306",
    "R-501310",
    "R-501333",
@@ -1567,7 +1579,6 @@
    "R-501370",
    "R-501400",
    "R-501430",
-   "R-501431",
    "R-501432",
    "R-501439",
    "R-501442",
@@ -1579,37 +1590,36 @@
    "R-501456",
    "R-501457",
    "R-501458",
+   "R-501459",
    "R-501468",
    "Senior Product Manager",
-   "Senior Product Manager locations 3 Locations time type Full time posted on Posted 11 Days Ago R-501400",
+   "Senior Product Manager locations 3 Locations time type Full time posted on Posted 12 Days Ago R-501400",
    "Skip to main content",
    "Software Engineer",
-   "Software Engineer locations India-Ahmedabad-Office time type Full time posted on Posted 24 Days Ago R-501439",
+   "Software Engineer locations India-Ahmedabad-Office time type Full time posted on Posted 25 Days Ago R-501439",
    "Sr. Growth Marketing Manager",
-   "Sr. Growth Marketing Manager locations Canada-Toronto, ON-Office time type Full time posted on Posted 11 Days Ago R-501450",
+   "Sr. Growth Marketing Manager locations Canada-Toronto, ON-Office time type Full time posted on Posted 12 Days Ago R-501450",
    "Territory Account Executive",
-   "Territory Account Executive locations 2 Locations posted on Posted 18 Days Ago R-501310"
+   "Territory Account Executive locations 2 Locations posted on Posted 19 Days Ago R-501310"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US": {
   "company": "BofA",
   "items": [
-   "1 - 20 of 1974 jobs",
-   "1974 JOBS FOUND",
+   "1 - 20 of 1983 jobs",
+   "1983 JOBS FOUND",
+   "26015473",
    "26025614",
    "26031767",
    "26033969",
    "26040404",
    "26041358",
-   "26041847",
    "26041930",
    "26042034",
-   "26042240",
    "26042716",
    "26042726",
    "26042728",
-   "26042765",
    "26043005",
    "26043325",
    "26043389",
@@ -1617,35 +1627,37 @@
    "26043443",
    "26043760",
    "26043991",
+   "26043995",
+   "26044124",
    "About Us",
    "Bank of America",
    "Brokerage and Advisory Solutions Financial Advisor",
-   "Brokerage and Advisory Solutions Financial Advisor locations New York time type Full time posted on Posted 10 Days Ago 26033969",
+   "Brokerage and Advisory Solutions Financial Advisor locations New York time type Full time posted on Posted 11 Days Ago 26033969",
    "Business Solutions Advisor - Briarwood Financial Center",
-   "Business Solutions Advisor - Briarwood Financial Center locations Ann Arbor time type Full time posted on Posted 2 Days Ago 26043991",
+   "Business Solutions Advisor - Briarwood Financial Center locations Ann Arbor time type Full time posted on Posted 3 Days Ago 26043991",
+   "Business Solutions Advisor - Capitol Berryessa Financial Center",
+   "Business Solutions Advisor - Capitol Berryessa Financial Center locations San Jose time type Full time posted on Posted Today 26043995",
    "Business Solutions Advisor - Costa Mesa Financial Center - Bilingual Spanish Required",
    "Business Solutions Advisor - Hallandale Beach Financial Center - Hallandale , FL",
-   "Business Solutions Advisor - Hallandale Beach Financial Center - Hallandale , FL locations Hallandale time type Full time posted on Posted 9 Days Ago 26043005",
-   "Business Solutions Advisor - Hesperian La Playa Financial Center - Bilingual Spanish Required",
-   "Business Solutions Advisor - Lake Grove Financial Center",
-   "Business Solutions Advisor - Lake Grove Financial Center locations Lake Oswego time type Full time posted on Posted 17 Days Ago 26042240",
+   "Business Solutions Advisor - Hallandale Beach Financial Center - Hallandale , FL locations Hallandale time type Full time posted on Posted 10 Days Ago 26043005",
    "Business Solutions Advisor - Riverside Woodman Financial Center - Armenian Required",
    "Business Solutions Advisor - San Diego Market",
-   "Business Solutions Advisor - San Diego Market locations San Diego time type Full time posted on Posted 5 Days Ago 26043760",
-   "Consumer Investments Money Movement Service Representative - Chandler, AZ",
-   "Consumer Investments Money Movement Service Representative - Chandler, AZ locations Chandler time type Full time posted on Posted 12 Days Ago 26042765",
+   "Business Solutions Advisor - San Diego Market locations San Diego time type Full time posted on Posted 6 Days Ago 26043760",
    "Credit Advisor - Global Wealth & Investment Management",
-   "Credit Advisor - Global Wealth & Investment Management locations 2 Locations time type Full time posted on Posted 9 Days Ago 26043325",
+   "Credit Advisor - Global Wealth & Investment Management locations 2 Locations time type Full time posted on Posted 10 Days Ago 26043325",
+   "Credit Advisor - Global Wealth & Investment Management locations 4 Locations time type Full time posted on Posted Today 26044124",
    "Credit Analyst III - Financial Analysis Monitoring & Portfolio Management Specialist",
    "Credit Officer II - Registered - Global Wealth & Investment Management - Securities Based Lending Specialist - Los Angeles",
    "Credit Underwriter I/II - Custom Lending - Global Wealth & Investment Management",
-   "Credit Underwriter I/II - Custom Lending - Global Wealth & Investment Management locations 2 Locations time type Full time posted on Posted 9 Days Ago 26043389",
+   "Credit Underwriter I/II - Custom Lending - Global Wealth & Investment Management locations 2 Locations time type Full time posted on Posted 10 Days Ago 26043389",
    "Credit Underwriter II / Sr. Credit Underwriter - Banc of America Public Capital Corporation Government Finance",
    "Each employee brings unique skills, background and opinions. We see opportunity and inclusion as our platform for innovation and a key component in our success.",
    "Follow Us",
    "Global Impact",
    "Merrill Market Supervision Manager",
-   "Merrill Market Supervision Manager locations Minneapolis time type Full time posted on Posted 9 Days Ago 26025614",
+   "Merrill Market Supervision Manager locations Minneapolis time type Full time posted on Posted 10 Days Ago 26025614",
+   "Merrill Performance Coach",
+   "Merrill Performance Coach locations 20 Locations time type Full time posted on Posted Today 26015473",
    "Opportunity and Inclusion",
    "Our Values",
    "Our Values Learn about our four values that represent what we believe.",
@@ -1653,28 +1665,27 @@
    "Partnering Locally Learn about some of the ways Bank of America is making a difference in the communities we serve.",
    "Pay Transparency:",
    "Relationship Banker",
-   "Relationship Banker locations Tulsa time type Full time posted on Posted 2 Days Ago 26040404",
+   "Relationship Banker locations Tulsa time type Full time posted on Posted 3 Days Ago 26040404",
    "Retail Client Manager - Consumer Vehicle Lending/Dealer Sales - Albany, NY Market",
-   "Retail Client Manager - Consumer Vehicle Lending/Dealer Sales - Albany, NY Market locations Albany time type Full time posted on Posted 12 Days Ago 26042728",
+   "Retail Client Manager - Consumer Vehicle Lending/Dealer Sales - Albany, NY Market locations Albany time type Full time posted on Posted 13 Days Ago 26042728",
    "Retail Client Manager - Consumer Vehicle Lending/Dealer Sales - Camp Hill, PA Market",
    "Retail Client Manager - Consumer Vehicle Lending/Dealer Sales - Woodbury, MN Market",
-   "Retail Client Manager - Consumer Vehicle Lending/Dealer Sales - Woodbury, MN Market locations WOODBURY time type Full time posted on Posted 12 Days Ago 26042716",
+   "Retail Client Manager - Consumer Vehicle Lending/Dealer Sales - Woodbury, MN Market locations WOODBURY time type Full time posted on Posted 13 Days Ago 26042716",
    "Skip to main content",
    "Special Asset Group Credit Officer II",
-   "Special Asset Group Credit Officer II locations 2 Locations time type Full time posted on Posted 2 Days Ago 26041930",
+   "Special Asset Group Credit Officer II locations 2 Locations time type Full time posted on Posted 3 Days Ago 26041930",
    "https://careers.bankofamerica.com/en-us/pay-transparency"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://job-boards.eu.greenhouse.io/unframe": {
   "company": "Unframe",
   "items": [
-   "24 jobs",
+   "21 jobs",
    "Applied AI Researcher",
    "Applied AI Researcher Tel Aviv-Yafo, Tel Aviv District, Israel",
    "Atlanta, Georgia, United States",
    "Atlanta, Georgia, United States; Miami, Florida, United States; New York, New York, United States; New York, New York, United States; North Carolina, USA",
-   "Austin, Texas, United States",
    "Berlin, Berlin, Germany",
    "Boston, Massachusetts, United States",
    "Chicago, Illinois, United States",
@@ -1691,10 +1702,6 @@
    "Forward Deployed Engineer",
    "Forward Deployed Engineer Tel Aviv-Yafo, Tel Aviv District, Israel",
    "Full Stack Software Engineer",
-   "Full Stack Software Engineer (North Carolina)",
-   "Full Stack Software Engineer (North Carolina) North Carolina, USA",
-   "Full Stack Software Engineer (Remote)",
-   "Full Stack Software Engineer (Remote) Austin, Texas, United States",
    "Full Stack Software Engineer Tel Aviv-Yafo, Tel Aviv District, Israel",
    "Group Product Manager \u2013 Product Growth New",
    "Group Product Manager \u2013 Product Growth New Tel Aviv-Yafo, Tel Aviv District, Israel",
@@ -1703,7 +1710,6 @@
    "Los Angeles, California, United States; San Diego, California, United States; San Francisco, California, United States",
    "Marketing",
    "New York, New York, United States",
-   "North Carolina, USA",
    "Product Growth",
    "Product Manager",
    "Product Manager Tel Aviv-Yafo, Tel Aviv District, Israel",
@@ -1732,12 +1738,12 @@
    "VP, Global Partnerships & Alliances United States",
    "www.unframe.ai"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003": {
   "company": "cohere",
   "items": [
-   "26 jobs",
+   "24 jobs",
    "Business Intelligence Engineer",
    "Business Intelligence Engineer Hyderabad, Telangana, India",
    "Clinical Informatics",
@@ -1756,8 +1762,6 @@
    "Lead Data Engineer Hyderabad, Telangana, India",
    "Lead DevOps Engineer",
    "Lead DevOps Engineer United States",
-   "Lead Governance, Risk and Compliance Manager",
-   "Lead Governance, Risk and Compliance Manager United States",
    "Lead Healthcare Analyst",
    "Lead Healthcare Analyst Remote; United States",
    "Lead Software Engineer - Integrations",
@@ -1771,13 +1775,12 @@
    "PDDE Team",
    "Product",
    "Remote; United States",
-   "Security",
    "Senior Applied Scientist",
    "Senior Applied Scientist Remote; United States",
+   "Senior Business Analyst - Data Platform",
+   "Senior Business Analyst - Data Platform United States",
    "Senior Data Engineer",
    "Senior Data Engineer Hyderabad, Telangana, India",
-   "Senior Manager, Data Platform Engineering",
-   "Senior Manager, Data Platform Engineering Remote; United States",
    "Software Engineering",
    "Sr. Clinical Configuration Analyst",
    "Sr. Clinical Configuration Analyst Hyderabad, Telangana, India",
@@ -1787,8 +1790,6 @@
    "Sr. Forward Deployed Engineer United States",
    "Sr. SDET Engineer",
    "Sr. SDET Engineer Hyderabad, Telangana, India",
-   "Sr. Software Engineer",
-   "Sr. Software Engineer Hyderabad, Telangana, India",
    "Sr.AI Engineer",
    "Sr.AI Engineer Hyderabad, Telangana, India",
    "Staff Applied Scientist",
@@ -1805,7 +1806,7 @@
    "Staff Software Engineer, Integration Hyderabad, Telangana, India",
    "United States"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://www.abaka.ai/careers": {
   "company": "Abaka",
@@ -1835,28 +1836,30 @@
    "Support You to Do Your Best Work",
    "What Excites You About Abaka AI"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://careers.yale.edu/us/en/search-results": {
   "company": "yale",
   "items": [
    "Search Results"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://credit-mgmt.com/index.php/positions/": {
   "company": "Credit Management",
-  "items": [],
-  "checked": "2026-11-28T10:16:04.066197-08:00"
+  "items": [
+   "Build Your Future at Credit Management",
+   "Learn about our culture.",
+   "WATCH VIDEO"
+  ],
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d": {
   "company": "Mimecast",
   "items": [
-   "1 - 8 of 8 jobs",
-   "8 JOBS FOUND",
+   "1 - 7 of 7 jobs",
+   "7 JOBS FOUND",
    "About Us",
-   "Associate Threat Response Analyst-3",
-   "Associate Threat Response Analyst-3 locations India - Bengaluru posted on Posted 30+ Days Ago India - Bengaluru R6732",
    "Australia - Victoria",
    "Clear All (1)",
    "Engineering",
@@ -1871,13 +1874,12 @@
    "R6717",
    "R6726",
    "R6727",
-   "R6732",
    "R6765",
    "Senior Architect - GCI",
    "Senior Architect - GCI locations India - Bengaluru posted on Posted 30+ Days Ago India - Bengaluru R6440",
    "Senior Forward Deployed Engineer",
-   "Senior Forward Deployed Engineer locations Australia - Victoria posted on Posted 4 Days Ago Australia - Victoria R6727",
-   "Senior Forward Deployed Engineer locations Singapore posted on Posted 4 Days Ago Singapore R6726",
+   "Senior Forward Deployed Engineer locations Australia - Victoria posted on Posted 5 Days Ago Australia - Victoria R6727",
+   "Senior Forward Deployed Engineer locations Singapore posted on Posted 5 Days Ago Singapore R6726",
    "Senior Program Manager",
    "Senior Software Engineer",
    "Senior Software Engineer locations India - Bengaluru posted on Posted 30+ Days Ago India - Bengaluru R6624",
@@ -1888,7 +1890,7 @@
    "United States of America - Massachusetts - Lexington",
    "United States of America - Ohio - Columbus"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://job-boards.greenhouse.io/gradial?gh_src=bh1uowf59us": {
   "company": "Gradial",
@@ -1940,8 +1942,8 @@
    "Staff Software Engineer, Backend Seattle, WA",
    "Staff Software Engineer, Data",
    "Staff Software Engineer, Data Seattle, WA",
-   "Staff Software Engineer, Web & Email Infrastructure New",
-   "Staff Software Engineer, Web & Email Infrastructure New Seattle, WA",
+   "Staff Software Engineer, Web & Email Infrastructure",
+   "Staff Software Engineer, Web & Email Infrastructure Seattle, WA",
    "Strategic Account Executive",
    "Strategic Account Executive Remote USA",
    "Talent Acquisition Coordinator",
@@ -1950,7 +1952,7 @@
    "Talent Pool Seattle, WA",
    "Transformation"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f": {
   "company": "Clair Health",
@@ -1984,7 +1986,7 @@
    "Social Media Manager (Contract-to-Hire)",
    "Social Media Manager (Contract-to-Hire) New York, NY Menlo Park, CA $25 - $100 per hour \u00b7 Contractor"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.ashbyhq.com/FLORA": {
   "company": "Flora",
@@ -2005,7 +2007,7 @@
    "Social Media Creative (Contract)",
    "Social Media Creative (Contract) Marketing \u2022 New York City \u2022 Contract \u2022 On-site $50 \u2013 $125 per hour"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.ashbyhq.com/trovy": {
   "company": "Trovy",
@@ -2033,7 +2035,7 @@
    "VP, Marketing",
    "VP, Marketing Marketing \u2022 New York City \u2022 Full time \u2022 On-site"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://forgepoint.ai/careers#open-roles": {
   "company": "ForgePoint",
@@ -2043,7 +2045,7 @@
    "Loading open roles\u2026",
    "View roles on Ashby \u2197"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.ashbyhq.com/partiful": {
   "company": "Partiful",
@@ -2084,7 +2086,7 @@
    "\ud83e\uddbe Head of Engineering",
    "\ud83e\uddbe Head of Engineering Engineering \u2022 New York, NY \u2022 Full time \u2022 On-site"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://jobs.ashbyhq.com/socket": {
   "company": "Socket",
@@ -2099,6 +2101,8 @@
    "$165K \u2013 $220K \u2022 Offers Equity \u2022 Offers Commission",
    "$190K \u2013 $250K \u2022 Offers Equity \u2022 Offers Commission",
    "$300K \u2013 $350K \u2022 Offers Equity",
+   "Account Executive, EMEA",
+   "Account Executive, EMEA Sales \u2022 United Kingdom; Denmark; Portugal \u2022 Full time \u2022 Remote",
    "Account Executive, Japan",
    "Account Executive, Japan Sales \u2022 Japan \u2022 Full time \u2022 Remote",
    "Commercial Counsel",
@@ -2131,7 +2135,7 @@
    "Manager, Technical Account Teams (Enterprise) Customer Success \u2022 United States; Canada \u2022 Full time \u2022 Remote",
    "Manager, Technical Account Teams (Europe)",
    "Manager, Technical Account Teams (Europe) Customer Success \u2022 United Kingdom; Denmark; Remote \u2022 Full time \u2022 Remote",
-   "Open Positions (22)",
+   "Open Positions (23)",
    "Operations & Strategy \u2022 United States \u2022 Full time \u2022 Remote",
    "Research Intern",
    "Research Intern Socket Labs \u2022 United States \u2022 Full time \u2022 Remote",
@@ -2146,6 +2150,7 @@
    "Sales Engineering \u2022 United Kingdom; Denmark; Portugal \u2022 Full time \u2022 Remote",
    "Sales Engineering \u2022 United States \u2022 Full time \u2022 Remote",
    "Sales \u2022 Japan \u2022 Full time \u2022 Remote",
+   "Sales \u2022 United Kingdom; Denmark; Portugal \u2022 Full time \u2022 Remote",
    "Senior Platform Engineer",
    "Senior Platform Engineer Technology \u2022 Remote \u2022 Full time",
    "Socket Labs \u2022 United States \u2022 Full time \u2022 Remote",
@@ -2172,7 +2177,7 @@
    "Vulnerability Research Engineer Vulnerability Research \u2022 Remote \u2022 Full time $110K \u2013 $170K \u2022 Offers Equity",
    "Vulnerability Research \u2022 Remote \u2022 Full time"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://www.paraform.com/careers#job-listings": {
   "company": "Paraform",
@@ -2180,14 +2185,14 @@
    "Demand 1 role",
    "Engineering 4 roles",
    "Finance 2 roles",
-   "Go To Market 5 roles",
+   "Go To Market 4 roles",
    "Hiring as we know it is broken. Be part of the team that\u2019s fixing it.",
    "Marketing 1 role",
    "Operations 2 roles",
    "People Operations 1 role",
    "Talent 2 roles"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://www.andera.ai/careers": {
   "company": "Andera",
@@ -2207,7 +2212,7 @@
    "Read on Axios Read about our $37M raise on Axios",
    "That is why we are building Andera."
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  },
  "https://www.herosafety.com/about": {
   "company": "Hero",
@@ -2268,6 +2273,6 @@
    "What You'll Do:",
    "jobs@herosafety.com"
   ],
-  "checked": "2026-11-29T10:43:38.399957-08:00"
+  "checked": "2026-11-30T15:26:20.764486-08:00"
  }
 }
