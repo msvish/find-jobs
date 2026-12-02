@@ -1,5 +1,58 @@
 [
  {
+  "checked": "2026-12-02T00:00:29.903744-08:00",
+  "findings": [
+   {
+    "company": "M&T",
+    "url": "https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000",
+    "first": false,
+    "emails": [
+     "careersitesupport@mtb.com"
+    ],
+    "items": [
+     {
+      "title": "Senior Software Engineer - .NET/C# & Production Support",
+      "loc": "Buffalo, NY",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   },
+   {
+    "company": "Move Works",
+    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Staff Software Engineer, Agent Eval Platform",
+      "loc": "Mountain view, California, United states, Full-time",
+      "ok": "match",
+      "score": 2
+     }
+    ]
+   },
+   {
+    "company": "cohere",
+    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Engineering Manager, Platform Team (DevOps) New",
+      "loc": "United States",
+      "ok": "match",
+      "score": 2
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
+   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n"
+  ]
+ },
+ {
   "checked": "2026-11-30T15:26:20.764486-08:00",
   "findings": [
    {
@@ -192,95 +245,6 @@
   "errors": [
    "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
    "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
-  ]
- },
- {
-  "checked": "2026-11-24T12:41:25.922345-08:00",
-  "findings": [
-   {
-    "company": "University of Rochester",
-    "url": "https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Sr. Data Scientist- UR Health Lab",
-      "loc": "Remote",
-      "ok": "unknown",
-      "score": 0
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
-  ]
- },
- {
-  "checked": "2026-11-24T10:15:59.696361-08:00",
-  "findings": [],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
-  ]
- },
- {
-  "checked": "2026-11-24T10:00:36.044178-08:00",
-  "findings": [
-   {
-    "company": "cohere",
-    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Senior Applied Scientist",
-      "loc": "Remote; United States",
-      "ok": "match",
-      "score": 3
-     }
-    ]
-   },
-   {
-    "company": "Gradial",
-    "url": "https://job-boards.greenhouse.io/gradial?gh_src=bh1uowf59us",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Staff Software Engineer, Web & Email Infrastructure tags.new",
-      "loc": "Seattle, WA",
-      "ok": "match",
-      "score": 2
-     }
-    ]
-   },
-   {
-    "company": "Andera",
-    "url": "https://www.andera.ai/careers",
-    "first": true,
-    "emails": [
-     "team@andera.ai"
-    ],
-    "items": [
-     {
-      "title": "Founding AI Engineer San Francisco On-site",
-      "loc": "San Francisco",
-      "ok": "match",
-      "score": 3
-     },
-     {
-      "title": "Lead AI Engineer San Francisco On-site",
-      "loc": "San Francisco",
-      "ok": "match",
-      "score": 3
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers"
   ]
  }
 ]
