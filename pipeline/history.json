@@ -1,5 +1,46 @@
 [
  {
+  "checked": "2026-12-05T10:48:09.886400-08:00",
+  "findings": [
+   {
+    "company": "M&T",
+    "url": "https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000",
+    "first": false,
+    "emails": [
+     "careersitesupport@mtb.com"
+    ],
+    "items": [
+     {
+      "title": "Senior Software Engineer - Payments Technology (.NET)",
+      "loc": "Wilmington, DE",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   },
+   {
+    "company": "BofA",
+    "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Senior Data Scientist - Enterprise Credit",
+      "loc": "",
+      "ok": "unknown",
+      "score": 0
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
+   "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
+   "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n",
+   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
+  ]
+ },
+ {
   "checked": "2026-12-04T11:07:56.780303-08:00",
   "findings": [
    {
@@ -224,60 +265,6 @@
   "errors": [
    "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
    "Credit Management: HTTPSConnectionPool(host='credit-mgmt.com', port=443): Max retries exceeded with url: /index.php/positions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='credit-mgmt.com', port=443) at 0x7f8242516420>, 'Connection to credit-mgmt.com timed out. (connect timeout=25)'))"
-  ]
- },
- {
-  "checked": "2026-11-28T10:16:04.066197-08:00",
-  "findings": [],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
-  ]
- },
- {
-  "checked": "2026-11-27T13:34:10.805953-08:00",
-  "findings": [
-   {
-    "company": "Gradial",
-    "url": "https://job-boards.greenhouse.io/gradial?gh_src=bh1uowf59us",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Staff Software Engineer, Web & Email Infrastructure New",
-      "loc": "Seattle, WA",
-      "ok": "match",
-      "score": 2
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
-  ]
- },
- {
-  "checked": "2026-11-27T11:29:48.998247-08:00",
-  "findings": [
-   {
-    "company": "Gradial",
-    "url": "https://job-boards.greenhouse.io/gradial?gh_src=bh1uowf59us",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Staff Software Engineer, Web & Email Infrastructure tags.new",
-      "loc": "Seattle, WA",
-      "ok": "match",
-      "score": 2
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
   ]
  }
 ]
