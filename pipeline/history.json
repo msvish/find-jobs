@@ -1,5 +1,17 @@
 [
  {
+  "checked": "2026-12-06T10:44:56.381491-08:00",
+  "findings": [],
+  "errors": [
+   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
+   "M&T: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000\", waiting until \"networkidle\"\n",
+   "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
+   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n",
+   "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n",
+   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
+  ]
+ },
+ {
   "checked": "2026-12-05T10:48:09.886400-08:00",
   "findings": [
    {
@@ -257,14 +269,6 @@
   "errors": [
    "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
    "Unsiloed AI: HTTPSConnectionPool(host='jobs.gem.com', port=443): Read timed out. (read timeout=25)"
-  ]
- },
- {
-  "checked": "2026-11-29T10:43:38.399957-08:00",
-  "findings": [],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "Credit Management: HTTPSConnectionPool(host='credit-mgmt.com', port=443): Max retries exceeded with url: /index.php/positions/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='credit-mgmt.com', port=443) at 0x7f8242516420>, 'Connection to credit-mgmt.com timed out. (connect timeout=25)'))"
   ]
  }
 ]
