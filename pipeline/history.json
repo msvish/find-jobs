@@ -1,5 +1,69 @@
 [
  {
+  "checked": "2026-12-07T15:50:44.221216-08:00",
+  "findings": [
+   {
+    "company": "Move Works",
+    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Software Engineer, Agentic Systems - Moveworks",
+      "loc": "Mountain View",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   },
+   {
+    "company": "Litera",
+    "url": "https://litera.wd12.myworkdayjobs.com/en-US/Litera_Careers",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Data Engineer",
+      "loc": "Denver, CO",
+      "ok": "match",
+      "score": 3
+     }
+    ]
+   },
+   {
+    "company": "cohere",
+    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Sr. Software Engineer, Data Platform New",
+      "loc": "United States",
+      "ok": "match",
+      "score": 4
+     }
+    ]
+   },
+   {
+    "company": "Partiful",
+    "url": "https://jobs.ashbyhq.com/partiful",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Product Engineering Manager",
+      "loc": "New York, NY",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers"
+  ]
+ },
+ {
   "checked": "2026-12-06T10:44:56.381491-08:00",
   "findings": [],
   "errors": [
@@ -230,45 +294,6 @@
   "errors": [
    "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
    "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n"
-  ]
- },
- {
-  "checked": "2026-11-30T15:26:20.764486-08:00",
-  "findings": [
-   {
-    "company": "M&T",
-    "url": "https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000",
-    "first": false,
-    "emails": [
-     "careersitesupport@mtb.com"
-    ],
-    "items": [
-     {
-      "title": "Full Stack Senior Software Engineer - .Net/Azure/ AI",
-      "loc": "Wilmington, DE",
-      "ok": "match",
-      "score": 3
-     }
-    ]
-   },
-   {
-    "company": "Gradial",
-    "url": "https://job-boards.greenhouse.io/gradial?gh_src=bh1uowf59us",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Staff Software Engineer, Web & Email Infrastructure",
-      "loc": "Seattle, WA",
-      "ok": "match",
-      "score": 2
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "Unsiloed AI: HTTPSConnectionPool(host='jobs.gem.com', port=443): Read timed out. (read timeout=25)"
   ]
  }
 ]
