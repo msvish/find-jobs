@@ -1,5 +1,49 @@
 [
  {
+  "checked": "2026-12-08T13:57:49.752317-08:00",
+  "findings": [
+   {
+    "company": "University of Alabama",
+    "url": "https://uab.taleo.net/careersection/ext/jobsearch.ftl",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "DATA SCIENTIST SENIOR",
+      "loc": "",
+      "ok": "unknown",
+      "score": 0
+     }
+    ]
+   },
+   {
+    "company": "cohere",
+    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Engineering Manager, Platform Team (DevOps)",
+      "loc": "United States",
+      "ok": "match",
+      "score": 2
+     },
+     {
+      "title": "Lead Software Engineer",
+      "loc": "United States",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
+   "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
+   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
+  ]
+ },
+ {
   "checked": "2026-12-07T15:50:44.221216-08:00",
   "findings": [
    {
