@@ -1,5 +1,52 @@
 [
  {
+  "checked": "2026-12-09T16:55:55.249878-08:00",
+  "findings": [
+   {
+    "company": "Lila Sciences",
+    "url": "https://job-boards.greenhouse.io/lilasciences?departments%5B%5D=4022721009&departments%5B%5D=4011901009",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Senior Research Data Engineer, Life Science",
+      "loc": "San Francisco, CA USA",
+      "ok": "match",
+      "score": 3
+     },
+     {
+      "title": "Staff Machine Learning Engineer, Applied AI",
+      "loc": "Cambridge, MA USA; San Francisco, CA USA",
+      "ok": "match",
+      "score": 3
+     }
+    ]
+   },
+   {
+    "company": "cohere",
+    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Staff Software Engineer New",
+      "loc": "United States",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
+   "M&T: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000\", waiting until \"networkidle\"\n",
+   "Ryan: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ryancompanies.wd5.myworkdayjobs.com/en-US/ryancompanies\", waiting until \"networkidle\"\n",
+   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n",
+   "BofA: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US\", waiting until \"networkidle\"\n",
+   "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n"
+  ]
+ },
+ {
   "checked": "2026-12-08T13:57:49.752317-08:00",
   "findings": [
    {
@@ -285,59 +332,6 @@
    "BofA: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US\", waiting until \"networkidle\"\n",
    "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n",
    "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
-  ]
- },
- {
-  "checked": "2026-12-02T00:00:29.903744-08:00",
-  "findings": [
-   {
-    "company": "M&T",
-    "url": "https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000",
-    "first": false,
-    "emails": [
-     "careersitesupport@mtb.com"
-    ],
-    "items": [
-     {
-      "title": "Senior Software Engineer - .NET/C# & Production Support",
-      "loc": "Buffalo, NY",
-      "ok": "match",
-      "score": 1
-     }
-    ]
-   },
-   {
-    "company": "Move Works",
-    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Staff Software Engineer, Agent Eval Platform",
-      "loc": "Mountain view, California, United states, Full-time",
-      "ok": "match",
-      "score": 2
-     }
-    ]
-   },
-   {
-    "company": "cohere",
-    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Engineering Manager, Platform Team (DevOps) New",
-      "loc": "United States",
-      "ok": "match",
-      "score": 2
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n"
   ]
  }
 ]
