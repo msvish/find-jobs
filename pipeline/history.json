@@ -1,5 +1,46 @@
 [
  {
+  "checked": "2026-12-11T19:24:57.971602-08:00",
+  "findings": [
+   {
+    "company": "cohere",
+    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Lead DevOps Engineer United States",
+      "loc": "",
+      "ok": "match",
+      "score": 2
+     }
+    ]
+   },
+   {
+    "company": "Mimecast",
+    "url": "https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Principal ML Engineer",
+      "loc": "United States of America - Ohio - Columbus",
+      "ok": "match",
+      "score": 3
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
+   "M&T: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000\", waiting until \"networkidle\"\n",
+   "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
+   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n",
+   "BofA: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US\", waiting until \"networkidle\"\n",
+   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
+  ]
+ },
+ {
   "checked": "2026-12-10T19:33:37.414019-08:00",
   "findings": [
    {
@@ -245,98 +286,6 @@
    "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
    "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
    "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n",
-   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
-  ]
- },
- {
-  "checked": "2026-12-04T11:07:56.780303-08:00",
-  "findings": [
-   {
-    "company": "M&T",
-    "url": "https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000",
-    "first": false,
-    "emails": [
-     "careersitesupport@mtb.com"
-    ],
-    "items": [
-     {
-      "title": "Lead Software Engineer",
-      "loc": "Buffalo, NY",
-      "ok": "match",
-      "score": 1
-     },
-     {
-      "title": "Senior Software Engineer",
-      "loc": "Buffalo, NY",
-      "ok": "match",
-      "score": 1
-     }
-    ]
-   },
-   {
-    "company": "Litera",
-    "url": "https://litera.wd12.myworkdayjobs.com/en-US/Litera_Careers",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Associate Software Engineer",
-      "loc": "Denver, CO",
-      "ok": "match",
-      "score": 4
-     },
-     {
-      "title": "Senior Software Engineer",
-      "loc": "Denver, CO",
-      "ok": "match",
-      "score": 1
-     }
-    ]
-   },
-   {
-    "company": "Factory AI",
-    "url": "https://factory.com/company#careers",
-    "first": true,
-    "emails": [],
-    "items": [
-     {
-      "title": "Software Engineer, AI",
-      "loc": "San Francisco, CA",
-      "ok": "match",
-      "score": 3
-     },
-     {
-      "title": "Software Engineer, Platform",
-      "loc": "San Francisco, CA",
-      "ok": "match",
-      "score": 2
-     },
-     {
-      "title": "Software Engineer, Data",
-      "loc": "San Francisco, CA",
-      "ok": "match",
-      "score": 1
-     },
-     {
-      "title": "Software Engineer, Federal",
-      "loc": "United States",
-      "ok": "match",
-      "score": 1
-     },
-     {
-      "title": "Software Engineer, Fullstack",
-      "loc": "San Francisco, CA",
-      "ok": "match",
-      "score": 1
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "Ryan: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ryancompanies.wd5.myworkdayjobs.com/en-US/ryancompanies\", waiting until \"networkidle\"\n",
-   "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
-   "BofA: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US\", waiting until \"networkidle\"\n",
    "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
   ]
  }
