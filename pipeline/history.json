@@ -1,5 +1,55 @@
 [
  {
+  "checked": "2026-12-13T17:56:49.824407-08:00",
+  "findings": [
+   {
+    "company": "M&T",
+    "url": "https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000",
+    "first": false,
+    "emails": [
+     "careersitesupport@mtb.com"
+    ],
+    "items": [
+     {
+      "title": "Lead SRE Engineer",
+      "loc": "Wilmington, DE",
+      "ok": "match",
+      "score": 2
+     },
+     {
+      "title": "Lead Software Engineer - .Net/Azure/Angular",
+      "loc": "Wilmington, DE",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   },
+   {
+    "company": "cohere",
+    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "AI Engineer II tags.new",
+      "loc": "United States",
+      "ok": "match",
+      "score": 4
+     },
+     {
+      "title": "Staff Software Engineer tags.new",
+      "loc": "United States",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers"
+  ]
+ },
+ {
   "checked": "2026-12-12T18:02:06.650592-08:00",
   "findings": [
    {
@@ -260,18 +310,6 @@
   ],
   "errors": [
    "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers"
-  ]
- },
- {
-  "checked": "2026-12-06T10:44:56.381491-08:00",
-  "findings": [],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "M&T: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000\", waiting until \"networkidle\"\n",
-   "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
-   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n",
-   "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n",
-   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
   ]
  }
 ]
