@@ -1,5 +1,43 @@
 [
  {
+  "checked": "2026-12-14T23:42:48.434805-08:00",
+  "findings": [
+   {
+    "company": "cohere",
+    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Sr. Software Engineer, Data Platform",
+      "loc": "United States",
+      "ok": "match",
+      "score": 4
+     }
+    ]
+   },
+   {
+    "company": "Gradial",
+    "url": "https://job-boards.greenhouse.io/gradial?gh_src=bh1uowf59us",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Staff Software Engineer, Web or Email Infrastructure",
+      "loc": "Seattle, WA",
+      "ok": "match",
+      "score": 2
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
+   "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
+   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
+  ]
+ },
+ {
   "checked": "2026-12-13T17:56:49.824407-08:00",
   "findings": [
    {
@@ -246,70 +284,6 @@
    "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
    "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
    "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
-  ]
- },
- {
-  "checked": "2026-12-07T15:50:44.221216-08:00",
-  "findings": [
-   {
-    "company": "Move Works",
-    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Software Engineer, Agentic Systems - Moveworks",
-      "loc": "Mountain View",
-      "ok": "match",
-      "score": 1
-     }
-    ]
-   },
-   {
-    "company": "Litera",
-    "url": "https://litera.wd12.myworkdayjobs.com/en-US/Litera_Careers",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Data Engineer",
-      "loc": "Denver, CO",
-      "ok": "match",
-      "score": 3
-     }
-    ]
-   },
-   {
-    "company": "cohere",
-    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Sr. Software Engineer, Data Platform New",
-      "loc": "United States",
-      "ok": "match",
-      "score": 4
-     }
-    ]
-   },
-   {
-    "company": "Partiful",
-    "url": "https://jobs.ashbyhq.com/partiful",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Product Engineering Manager",
-      "loc": "New York, NY",
-      "ok": "match",
-      "score": 1
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers"
   ]
  }
 ]
