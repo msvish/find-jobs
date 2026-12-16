@@ -1,5 +1,73 @@
 [
  {
+  "checked": "2026-12-15T20:46:23.260289-08:00",
+  "findings": [
+   {
+    "company": "mmstate",
+    "url": "https://explore.msujobs.msstate.edu/jobs/search",
+    "first": false,
+    "emails": [
+     "servicedesk@msstate.edu"
+    ],
+    "items": [
+     {
+      "title": "Research Engineer I II or III",
+      "loc": "",
+      "ok": "unknown",
+      "score": 5
+     }
+    ]
+   },
+   {
+    "company": "cohere",
+    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "AI Engineer II New",
+      "loc": "United States",
+      "ok": "match",
+      "score": 4
+     },
+     {
+      "title": "Engineering Manager, Platform Team (DevOps)",
+      "loc": "United States",
+      "ok": "match",
+      "score": 2
+     },
+     {
+      "title": "Staff Software Engineer New",
+      "loc": "United States",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   },
+   {
+    "company": "Factory AI",
+    "url": "https://factory.com/company#careers",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Software Engineer, Data and AI",
+      "loc": "San Francisco, CA",
+      "ok": "match",
+      "score": 3
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers",
+   "M&T: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000\", waiting until \"networkidle\"\n",
+   "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
+   "BofA: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US\", waiting until \"networkidle\"\n",
+   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
+  ]
+ },
+ {
   "checked": "2026-12-14T23:42:48.434805-08:00",
   "findings": [
    {
@@ -240,50 +308,6 @@
    "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n",
    "BofA: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US\", waiting until \"networkidle\"\n",
    "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n"
-  ]
- },
- {
-  "checked": "2026-12-08T13:57:49.752317-08:00",
-  "findings": [
-   {
-    "company": "University of Alabama",
-    "url": "https://uab.taleo.net/careersection/ext/jobsearch.ftl",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "DATA SCIENTIST SENIOR",
-      "loc": "",
-      "ok": "unknown",
-      "score": 0
-     }
-    ]
-   },
-   {
-    "company": "cohere",
-    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Engineering Manager, Platform Team (DevOps)",
-      "loc": "United States",
-      "ok": "match",
-      "score": 2
-     },
-     {
-      "title": "Lead Software Engineer",
-      "loc": "United States",
-      "ok": "match",
-      "score": 1
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
-   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
   ]
  }
 ]
