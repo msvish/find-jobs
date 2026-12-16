@@ -1,5 +1,78 @@
 [
  {
+  "checked": "2026-12-16T11:56:11.311997-08:00",
+  "findings": [
+   {
+    "company": "M&T",
+    "url": "https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000",
+    "first": false,
+    "emails": [
+     "careersitesupport@mtb.com"
+    ],
+    "items": [
+     {
+      "title": "Senior Software Engineer, AI Enablement - .NET, Angular",
+      "loc": "Buffalo, NY",
+      "ok": "match",
+      "score": 3
+     }
+    ]
+   },
+   {
+    "company": "Move Works",
+    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Engineering Manager, DevOps - Moveworks",
+      "loc": "Mountain View",
+      "ok": "match",
+      "score": 2
+     },
+     {
+      "title": "Sr Software Engineer , Search Infrastructure- Moveworks",
+      "loc": "Mountain View",
+      "ok": "match",
+      "score": 2
+     },
+     {
+      "title": "Staff Software Engineer ,Search Infrastructure - Moveworks",
+      "loc": "Mountain View",
+      "ok": "match",
+      "score": 2
+     }
+    ]
+   },
+   {
+    "company": "cohere",
+    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "AI Engineer II",
+      "loc": "United States",
+      "ok": "match",
+      "score": 4
+     },
+     {
+      "title": "Staff Software Engineer",
+      "loc": "United States",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers",
+   "Ryan: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ryancompanies.wd5.myworkdayjobs.com/en-US/ryancompanies\", waiting until \"networkidle\"\n",
+   "BofA: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US\", waiting until \"networkidle\"\n",
+   "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n"
+  ]
+ },
+ {
   "checked": "2026-12-15T20:46:23.260289-08:00",
   "findings": [
    {
