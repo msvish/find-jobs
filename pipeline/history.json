@@ -1,5 +1,186 @@
 [
  {
+  "checked": "2026-12-17T08:41:31.218874-08:00",
+  "findings": [
+   {
+    "company": "Litera",
+    "url": "https://litera.wd12.myworkdayjobs.com/en-US/Litera_Careers",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Associate Software Engineer",
+      "loc": "Denver, CO",
+      "ok": "match",
+      "score": 4
+     }
+    ]
+   },
+   {
+    "company": "EliseAI",
+    "url": "https://jobs.ashbyhq.com/EliseAI?departmentId=c812572c-b242-48d6-8a07-64bae44f5b85",
+    "first": true,
+    "emails": [],
+    "items": [
+     {
+      "title": "Senior Data Engineer",
+      "loc": "New York City; San Francisco",
+      "ok": "match",
+      "score": 3
+     },
+     {
+      "title": "Senior DevOps Engineer",
+      "loc": "New York City; San Francisco",
+      "ok": "match",
+      "score": 2
+     },
+     {
+      "title": "Founding Senior Software Engineer (Full Stack) | Healthcare",
+      "loc": "New York City",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Founding Senior Software Engineer | Healthcare",
+      "loc": "New York City",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Senior Software Engineer",
+      "loc": "San Francisco",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Senior Software Engineer (Full Stack)",
+      "loc": "New York City; San Francisco",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Software Engineer (Full Stack and Mobile)",
+      "loc": "New York City; San Francisco",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Staff Software Engineer",
+      "loc": "San Francisco",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   },
+   {
+    "company": "Rilla",
+    "url": "https://jobs.ashbyhq.com/rilla?departmentId=2d158596-24ab-4740-aeea-3f7ec10bc6c2",
+    "first": true,
+    "emails": [],
+    "items": [
+     {
+      "title": "Software Engineer, Applied AI",
+      "loc": "New York City",
+      "ok": "match",
+      "score": 3
+     },
+     {
+      "title": "Senior Software Engineer",
+      "loc": "New York City",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Senior Software Engineer, Mobile",
+      "loc": "New York City",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Software Engineer",
+      "loc": "New York City",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Software Engineer, Integrations",
+      "loc": "New York City",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Software Engineer, New Grads",
+      "loc": "New York City",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Staff Software Engineer",
+      "loc": "New York City",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   },
+   {
+    "company": "Lightning AI",
+    "url": "https://job-boards.greenhouse.io/lightningai?departments%5B%5D=4038991003",
+    "first": true,
+    "emails": [],
+    "items": [
+     {
+      "title": "AI Stack Principal Software Engineer New",
+      "loc": "Seattle, Washington, United States",
+      "ok": "match",
+      "score": 3
+     },
+     {
+      "title": "Backend Engineer",
+      "loc": "",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Senior Backend Engineer, Managed Services",
+      "loc": "",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Senior Software Engineer New",
+      "loc": "New York, New York, United States",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Senior Software Engineer, Agents",
+      "loc": "",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   },
+   {
+    "company": "PermitFlow",
+    "url": "https://jobs.ashbyhq.com/permitflow?departmentId=d33195eb-8978-4439-abc6-5a8a072de808",
+    "first": true,
+    "emails": [],
+    "items": [
+     {
+      "title": "Principal Software Engineer, Platform",
+      "loc": "New York City, NY; Remote",
+      "ok": "match",
+      "score": 2
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers",
+   "BofA: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US\", waiting until \"networkidle\"\n"
+  ]
+ },
+ {
   "checked": "2026-12-16T11:56:11.311997-08:00",
   "findings": [
    {
@@ -334,53 +515,6 @@
    "Ryan: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ryancompanies.wd5.myworkdayjobs.com/en-US/ryancompanies\", waiting until \"networkidle\"\n",
    "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
    "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
-  ]
- },
- {
-  "checked": "2026-12-09T16:55:55.249878-08:00",
-  "findings": [
-   {
-    "company": "Lila Sciences",
-    "url": "https://job-boards.greenhouse.io/lilasciences?departments%5B%5D=4022721009&departments%5B%5D=4011901009",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Senior Research Data Engineer, Life Science",
-      "loc": "San Francisco, CA USA",
-      "ok": "match",
-      "score": 3
-     },
-     {
-      "title": "Staff Machine Learning Engineer, Applied AI",
-      "loc": "Cambridge, MA USA; San Francisco, CA USA",
-      "ok": "match",
-      "score": 3
-     }
-    ]
-   },
-   {
-    "company": "cohere",
-    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Staff Software Engineer New",
-      "loc": "United States",
-      "ok": "match",
-      "score": 1
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "M&T: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000\", waiting until \"networkidle\"\n",
-   "Ryan: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ryancompanies.wd5.myworkdayjobs.com/en-US/ryancompanies\", waiting until \"networkidle\"\n",
-   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n",
-   "BofA: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US\", waiting until \"networkidle\"\n",
-   "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n"
   ]
  }
 ]
