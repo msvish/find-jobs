@@ -1,5 +1,41 @@
 [
  {
+  "checked": "2026-12-18T08:16:23.397768-08:00",
+  "findings": [
+   {
+    "company": "Gradial",
+    "url": "https://job-boards.greenhouse.io/gradial?gh_src=bh1uowf59us",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Software Engineer, AI Agents New",
+      "loc": "Seattle, WA",
+      "ok": "match",
+      "score": 3
+     }
+    ]
+   },
+   {
+    "company": "Factory AI",
+    "url": "https://factory.com/company#careers",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Infrastructure Engineer",
+      "loc": "San Francisco, CA",
+      "ok": "match",
+      "score": 2
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers"
+  ]
+ },
+ {
   "checked": "2026-12-17T08:41:31.218874-08:00",
   "findings": [
    {
@@ -473,47 +509,6 @@
    "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
    "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n",
    "BofA: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US\", waiting until \"networkidle\"\n",
-   "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
-  ]
- },
- {
-  "checked": "2026-12-10T19:33:37.414019-08:00",
-  "findings": [
-   {
-    "company": "M&T",
-    "url": "https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000",
-    "first": false,
-    "emails": [
-     "careersitesupport@mtb.com"
-    ],
-    "items": [
-     {
-      "title": "Lead Data Engineer \u2013 Azure, Snowflake, Python",
-      "loc": "Wilmington, DE",
-      "ok": "match",
-      "score": 3
-     }
-    ]
-   },
-   {
-    "company": "cohere",
-    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "AI Engineer II New",
-      "loc": "United States",
-      "ok": "match",
-      "score": 4
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "Ryan: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ryancompanies.wd5.myworkdayjobs.com/en-US/ryancompanies\", waiting until \"networkidle\"\n",
-   "Move Works: 403 Client Error: Forbidden for url: https://careers.servicenow.com/jobs/?search=moveworks&origin=global#open-roles",
    "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
   ]
  }
