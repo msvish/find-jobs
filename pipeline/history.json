@@ -1,5 +1,27 @@
 [
  {
+  "checked": "2026-12-20T07:42:08.377692-08:00",
+  "findings": [
+   {
+    "company": "Move Works",
+    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Sr. Software Engineer, Fullstack - Moveworks",
+      "loc": "Mountain View",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers"
+  ]
+ },
+ {
   "checked": "2026-12-19T07:29:04.178575-08:00",
   "findings": [
    {
@@ -466,32 +488,6 @@
   ],
   "errors": [
    "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers"
-  ]
- },
- {
-  "checked": "2026-12-12T18:02:06.650592-08:00",
-  "findings": [
-   {
-    "company": "Move Works",
-    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Engineering Manager, DevOps - Moveworks",
-      "loc": "Mountain View",
-      "ok": "match",
-      "score": 2
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 429 Client Error: Too Many Requests for url: https://www.rotto.com/careers",
-   "M&T: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000\", waiting until \"networkidle\"\n",
-   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n",
-   "BofA: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US\", waiting until \"networkidle\"\n",
-   "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n"
   ]
  }
 ]
