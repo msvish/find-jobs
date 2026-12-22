@@ -11,14 +11,14 @@
    "Software Engineer",
    "Strategic Account Manager"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://uab.taleo.net/careersection/ext/jobsearch.ftl": {
   "company": "University of Alabama",
   "items": [
    "112000000 Office of Chief Facilities Officer (26)",
-   "114402000 Temporary Services (40)",
-   "310000000 School of Medicine Dean's Office (141)",
+   "114402000 Temporary Services (41)",
+   "310000000 School of Medicine Dean's Office (139)",
    "320000000 School of Dentistry Dean's Office (18)",
    "992001001 Cooper Green Mercy (15)",
    "Access My Saved Searches",
@@ -30,7 +30,6 @@
    "Apply",
    "Apply \u200c Save Job Save Job",
    "Are you sure that you want to override it?",
-   "BUSINESS OFFICER II",
    "CGM Cooper Green",
    "CGM Cooper Green (15)",
    "CLINICAL RESEARCH COORDINATOR I",
@@ -41,25 +40,27 @@
    "CLINICAL RESEARCH REGULATORY COORDINATOR III",
    "Cancel",
    "Clear",
-   "Clerical & Administrative (75)",
+   "Clerical & Administrative (73)",
    "Clinical Patient Access Manager - Cooper Green",
-   "Clinical Research (43)",
+   "Clinical Research (44)",
+   "Computer Support Technician (Temp)",
    "Confirm",
    "Current University Employee Opportunities",
-   "Dec 17, 2026",
    "Dec 18, 2026",
    "Dec 21, 2026",
-   "EXECUTIVE ASSISTANT I",
+   "Dec 22, 2026",
    "FINANCIAL AFFAIRS ASSOCIATE II",
    "GRADUATE PROGRAM COORDINATOR-SEHS",
    "GRANTS ADMINISTRATOR SPECIALIST-SOE",
    "Graduate Internship - Group Practice - Cooper Green",
+   "HUMAN RESOURCES PARTNER ADMINISTRATOR",
    "Huntsville Regional Medical Campus (7)",
    "Job Field",
    "Job Openings",
-   "Job Openings 1 - 25 of 345",
+   "Job Openings 1 - 25 of 342",
    "Job Search",
    "Location",
+   "MANAGER-CLINICAL RESEARCH REGULATIONS",
    "Medical Technologist Lead - Laboratory Services - Cooper Green",
    "Montgomery Regional Medical Campus (1)",
    "Multi-line",
@@ -73,7 +74,7 @@
    "Patient Encounter Specialist - Clinic Administration - Cooper Green",
    "Posting Date",
    "Previous",
-   "Professional & Managerial (90)",
+   "Professional & Managerial (91)",
    "RESEARCH SCIENTIST",
    "RESEARCH SCIENTIST SENIOR",
    "RESEARCHER SENIOR",
@@ -91,13 +92,13 @@
    "Sign In",
    "Skip to main content",
    "Temporary Services",
-   "Temporary Services (44)",
+   "Temporary Services (45)",
    "The search name exceeds the maximum length allowed (200).",
    "To improve your search results, remove one or more filters.",
    "UAB Medicine Careers",
-   "UAB Temporary Services (43)",
+   "UAB Temporary Services (44)",
    "University",
-   "University (277)",
+   "University (273)",
    "University Careers",
    "View All Jobs",
    "Welcome. You are not signed in.",
@@ -105,7 +106,7 @@
    "You can also view all available job openings.",
    "You must specify a search query name."
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://secureframe.com/careers?utm_source=6P1Xe3GBV4#jobs": {
   "company": "Secureframe",
@@ -128,7 +129,7 @@
    "Software Engineer, New Grad Engineering \u00b7 Full-time \u00b7 New York, NY View position (opens in new tab)",
    "Staff Software Engineer Engineering \u00b7 Full-time \u00b7 New York, NY View position (opens in new tab)"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://explore.msujobs.msstate.edu/jobs/search": {
   "company": "mmstate",
@@ -146,15 +147,15 @@
    "012100 - School of Human Sciences",
    "012100 - School of Human Sciences (3 items)",
    "012102 - MSU Extension- Early Childhood Prog",
-   "012102 - MSU Extension- Early Childhood Prog (36 items)",
+   "012102 - MSU Extension- Early Childhood Prog (33 items)",
    "012300 - Brown Loam Branch Experiment Statio (2 items)",
    "012600 - Landscape Architecture (1 items)",
    "012800 - NE MS Branch Exp Station (1 items)",
    "013000 - CREC-So MS Branch Exp Station (3 items)",
    "013100 - Poultry Science (2 items)",
-   "013200 - Delta Research and Extension Center (6 items)",
+   "013200 - Delta Research and Extension Center (5 items)",
    "013600 - Ctr 4-H Youth Development (1 items)",
-   "013900 - Prairie Research Unit (2 items)",
+   "013900 - Prairie Research Unit (1 items)",
    "014000 - North MS Research and Extension Ctr (2 items)",
    "014001 - NMREC - Horticultural Unit (1 items)",
    "014600 - Pontotoc Ridge-Flatwoods Branch Exp (1 items)",
@@ -162,7 +163,6 @@
    "015900 - CREC-Coastal Research & Ext Center (5 items)",
    "015901 - CREC-Coastal Marine Ext Program",
    "015901 - CREC-Coastal Marine Ext Program (4 items)",
-   "016600 - Foundation Herds (1 items)",
    "017600 - MAFES Administrative Overhead (1 items)",
    "018000 - Southern Rural Development Center (1 items)",
    "019101 - MSU Extension- Adams County (1 items)",
@@ -184,7 +184,7 @@
    "020500 - Building Construction Science (3 items)",
    "030200 - Anthropology/Middle Eastern Culture (1 items)",
    "031100 - Biological Sciences (1 items)",
-   "031900 - Chemistry (3 items)",
+   "031900 - Chemistry (1 items)",
    "032700 - Communication (1 items)",
    "033900 - English (1 items)",
    "034300 - Classical & Modern Languages & Lit (1 items)",
@@ -193,7 +193,7 @@
    "038100 - Philosophy & Religion (2 items)",
    "038400 - Physics & Astronomy (4 items)",
    "038500 - Political Science and Public Adm (1 items)",
-   "038600 - Psychology (10 items)",
+   "038600 - Psychology (8 items)",
    "038800 - College of Arts & Sciences (1 items)",
    "041000 - Graduate Studies in Business (1 items)",
    "050405 - CEP-Migrant Ed (2 items)",
@@ -208,7 +208,6 @@
    "061300 - Industrial and Systems Engineering (4 items)",
    "061700 - Mechanical Engineering",
    "061700 - Mechanical Engineering (4 items)",
-   "061800 - Inst for Clean Energy Technology",
    "061800 - Inst for Clean Energy Technology (3 items)",
    "062900 - Computer Science and Engineering (2 items)",
    "068800 - Dean of Engineering (1 items)",
@@ -219,7 +218,8 @@
    "080500 - FWRC-Sustainable Bioproducts (3 items)",
    "088801 - Colg of Forest Resources-Dean (2 items)",
    "181000 - CVM Academic Affairs (1 items)",
-   "182000 - Department of Comparative Bio Scien (1 items)",
+   "182000 - Department of Comparative Bio Scien",
+   "182000 - Department of Comparative Bio Scien (2 items)",
    "183100 - CVM MVRDL",
    "183100 - CVM MVRDL (2 items)",
    "183300 - CVM MS Aquatic Diagnostic Lab (1 items)",
@@ -231,9 +231,7 @@
    "184200 - Animal and Emergency Referral Center (4 items)",
    "185370 - CVM Development (1 items)",
    "185400 - CVM Administrative Support (1 items)",
-   "185450 - CVM LARAC (1 items)",
    "190400 - MASEP (1 items)",
-   "190500 - Water Resources Research Institute",
    "190500 - Water Resources Research Institute (3 items)",
    "190700 - Mississippi State Chemical Lab (1 items)",
    "191000 - Geosystems Research Institute (1 items)",
@@ -241,7 +239,7 @@
    "192900 - nSPARC (1 items)",
    "193000 - HPC2 (2 items)",
    "193601 - CAVS Research (2 items)",
-   "193602 - CAVS Extension (2 items)",
+   "193602 - CAVS Extension (1 items)",
    "193603 - Instit for Systems Engr Resch(ISER) (2 items)",
    "193604 - Athlete Engineering Institute (1 items)",
    "193700 - ASSURE",
@@ -249,17 +247,16 @@
    "194000 - Raspet (2 items)",
    "194100 - Advanced Composites Institute (2 items)",
    "300100 - Career Center",
-   "300100 - Career Center (3 items)",
-   "300200 - University Television Center (1 items)",
+   "300100 - Career Center (2 items)",
    "300601 - The Dept of Ath Acad Supp Serv (3 items)",
    "308800 - Coll Prof & Cont Studies - Dean (2 items)",
-   "313203 - Meridian Healthcare Administration (2 items)",
+   "313203 - Meridian Healthcare Administration (1 items)",
    "313204 - Meridian Division of Education (2 items)",
    "313208 - Meridian - Physician Assistant (2 items)",
    "313214 - MSU-Riley Center (2 items)",
    "313218 - Meridian - School of Nursing (1 items)",
    "313223 - School of Health Professions (2 items)",
-   "313226 - Physical Therapy (2 items)",
+   "313226 - Physical Therapy (1 items)",
    "320100 - General Library (2 items)",
    "330100 - Information Tech Infrastructure (1 items)",
    "330201 - Information Security",
@@ -270,15 +267,15 @@
    "410600 - Financial Aid and Scholarships",
    "410600 - Financial Aid and Scholarships (2 items)",
    "410800 - Registrars Office",
-   "410800 - Registrars Office (2 items)",
-   "411200 - Enrollment Services (3 items)",
+   "410800 - Registrars Office (1 items)",
+   "411200 - Enrollment Services (1 items)",
    "411202 - AVP, Enrollment Services (1 items)",
    "412200 - WMSV Campus Radio Station",
    "412200 - WMSV Campus Radio Station (1 items)",
    "440601 - Holmes Center for Student Success",
    "440601 - Holmes Center for Student Success (1 items)",
    "440901 - Research & Tech Corp (1 items)",
-   "441300 - MS State University Foundation (3 items)",
+   "441300 - MS State University Foundation (2 items)",
    "460100 - Enterprise Information Systems (3 items)",
    "460200 - User Services (3 items)",
    "460500 - Office of Sponsored Projects (1 items)",
@@ -286,13 +283,12 @@
    "470300 - Receiving & Property Control",
    "470300 - Receiving & Property Control (1 items)",
    "470900 - Police",
-   "470900 - Police (4 items)",
+   "470900 - Police (3 items)",
    "470901 - Integrated Security Management Div (1 items)",
    "490140 - Building Services (1 items)",
    "490142 - Electrical (1 items)",
    "490146 - Plumbing (1 items)",
    "490400 - Custodial Services (3 items)",
-   "490505 - Event Services (1 items)",
    "493000 - Research Compliance and Security (2 items)",
    "511324",
    "511470",
@@ -301,13 +297,11 @@
    "511550",
    "511551",
    "511558",
-   "511559",
    "511566",
    "511570",
    "511572",
    "511573",
    "511576",
-   "511578",
    "511580",
    "511582",
    "511584",
@@ -315,10 +309,12 @@
    "511591",
    "511592",
    "511596",
+   "511601",
    "511605",
    "511610",
    "511611",
    "511613",
+   "511614",
    "511615",
    "511617",
    "511619",
@@ -333,17 +329,19 @@
    "751400 - Campus Landscape (3 items)",
    "890105 - Athletics - Football",
    "890105 - Athletics - Football (1 items)",
+   "890125 - Athletics - Women's Volleyball",
+   "890125 - Athletics - Women's Volleyball (1 items)",
    "890133 - Athletics - Bulldog Club (3 items)",
    "Academic Affairs - AAA",
-   "Academic Affairs - AAA (27 items)",
+   "Academic Affairs - AAA (23 items)",
    "Academic Affairs-Arch, Art and Design - AAC (6 items)",
    "Academic Affairs-Business and Industry - ABU (1 items)",
-   "Academic Affairs-College of Arts and Sciences - AAS (32 items)",
+   "Academic Affairs-College of Arts and Sciences - AAS (28 items)",
    "Academic Affairs-College of Education - AED (8 items)",
    "Academic Affairs-College of Engineering - AEN",
    "Academic Affairs-College of Engineering - AEN (16 items)",
    "Academic Affairs-Continuing Education - AAB (2 items)",
-   "Academic Affairs-Meridian Campus - AMC (13 items)",
+   "Academic Affairs-Meridian Campus - AMC (11 items)",
    "Academic Records Evaluator",
    "Accept all",
    "Accept essential only",
@@ -351,23 +349,21 @@
    "Access, Opportunity & Success - DDI (1 items)",
    "Adams County (1 items)",
    "Agri. Forestry and Vet Medicine - CALS - AGR",
-   "Agri. Forestry and Vet Medicine - CALS - AGR (55 items)",
+   "Agri. Forestry and Vet Medicine - CALS - AGR (52 items)",
    "Agri. Forestry and Vet Medicine - CVM - AVM",
    "Agri. Forestry and Vet Medicine - CVM - AVM (54 items)",
-   "Agri. Forestry and Vet Medicine - MAFES - GMA (27 items)",
+   "Agri. Forestry and Vet Medicine - MAFES - GMA (24 items)",
    "Agri. Forestry and Vet Medicine - MSUES - GEX",
    "Agri. Forestry and Vet Medicine - MSUES - GEX (21 items)",
    "Agri. Forestry and Vet Medicine-Forest Res - AFR",
    "Agri. Forestry and Vet Medicine-Forest Res - AFR (10 items)",
-   "Agricultural Assistant",
-   "Alabama (1 items)",
    "Animal Health Technician Trainee, I or II",
    "Assistant Professor",
    "Assistant Teacher - Head Start",
    "Assisting with implementation and evaluation of grant programs.",
    "Associate Director of Programs, ASSURE",
    "Athletics - PAT",
-   "Athletics - PAT (4 items)",
+   "Athletics - PAT (5 items)",
    "Biloxi, MS",
    "Biloxi, MS (2 items)",
    "Business Coordinator",
@@ -375,12 +371,13 @@
    "Category",
    "Central MS Area (2 items)",
    "City",
+   "Coordinator of Volleyball Operations",
    "Department",
    "Desoto County (1 items)",
-   "Development and Alumni - EXA (3 items)",
+   "Development and Alumni - EXA (2 items)",
    "Director, Employer Relations & Industry Connections",
    "Dispatcher",
-   "Displaying 1 - 30 of 355 in total",
+   "Displaying 1 - 30 of 335 in total",
    "Division",
    "Division of Finance and Administration - BSA",
    "Division of Finance and Administration - BSA (15 items)",
@@ -391,16 +388,16 @@
    "Extension Associate",
    "Extension/Research Associate",
    "Faculty",
-   "Faculty (87 items)",
+   "Faculty (84 items)",
    "Florida (2 items)",
    "Football Defensive Quality Control Coordinator",
    "Georgia (1 items)",
    "Hancock County (9 items)",
    "Handles routine and emergency radio, telephone and 911 calls for service following special or written instructions for transmitting and routing calls.",
    "Harrison County",
-   "Harrison County (9 items)",
+   "Harrison County (8 items)",
    "Head Start Positions",
-   "Head Start Positions (34 items)",
+   "Head Start Positions (31 items)",
    "Hinds County (2 items)",
    "IT Risk & Compliance Analyst",
    "Instructional Design Specialist",
@@ -409,7 +406,7 @@
    "Intermittent (37 items)",
    "Intermittent Worker",
    "Intermittent Worker (37 items)",
-   "Jackson County (5 items)",
+   "Jackson County (4 items)",
    "Jefferson County (1 items)",
    "Jones County",
    "Jones County (1 items)",
@@ -418,17 +415,17 @@
    "Lowndes County (1 items)",
    "MS Gulf Coast",
    "MS Gulf Coast (6 items)",
-   "Madison County (4 items)",
+   "Madison County (3 items)",
    "Main Campus - Starkville, MS",
-   "Main Campus - Starkville, MS (242 items)",
-   "Meridian Campus - Meridian, MS (12 items)",
+   "Main Campus - Starkville, MS (231 items)",
+   "Meridian Campus - Meridian, MS (10 items)",
    "Miami, FL (2 items)",
    "Mississippi - Main Campus",
-   "Mississippi - Main Campus (242 items)",
-   "Mississippi - Meridian Campus (14 items)",
+   "Mississippi - Main Campus (231 items)",
+   "Mississippi - Meridian Campus (12 items)",
    "Mississippi - Not located on main campus",
-   "Mississippi - Not located on main campus (92 items)",
-   "Monroe County (3 items)",
+   "Mississippi - Not located on main campus (86 items)",
+   "Monroe County (2 items)",
    "Neshoba County (1 items)",
    "Newport News, VA (1 items)",
    "Newton County (1 items)",
@@ -437,44 +434,42 @@
    "Northeast MS area (2 items)",
    "Office Associate",
    "Part-Time 12-Month",
-   "Part-Time 12-Month (7 items)",
+   "Part-Time 12-Month (6 items)",
    "Part-Time 9-Month (1 items)",
-   "Pearl River County (3 items)",
+   "Pearl River County (2 items)",
    "Pike County",
    "Pike County (2 items)",
    "Pontotoc County (1 items)",
    "Postdoctoral Associate",
    "Professional",
-   "Professional (133 items)",
+   "Professional (126 items)",
    "Program Assistant, PGM",
    "Property Control Assistant",
-   "Provides support and assistance to the research program to facilitate research activities in a specific area of discipline. This is a part-time, 50%, position.",
    "Rankin County",
    "Rankin County (7 items)",
    "Raymond, MS (3 items)",
    "Read more",
    "Regular Full-Time 12-month",
-   "Regular Full-Time 12-month (259 items)",
+   "Regular Full-Time 12-month (241 items)",
    "Regular Full-Time 9-month",
-   "Regular Full-Time 9-month (48 items)",
+   "Regular Full-Time 9-month (47 items)",
    "Rehired Retiree (1 items)",
    "Research - RES",
-   "Research - RES (44 items)",
-   "Research Engineer I II or III",
-   "Riley Campus - Meridian, MS (10 items)",
-   "Riley Center - Meridian, MS (9 items)",
+   "Research - RES (43 items)",
+   "Research Associate I or II (L,P,S)",
+   "Riley Campus - Meridian, MS (8 items)",
+   "Riley Center - Meridian, MS (7 items)",
    "Security Analyst",
    "Skip to jobs search results",
-   "South Alabama (1 items)",
    "South MS Area (3 items)",
    "Sr. Financial Aid Counselor",
-   "Stoneville, MS (6 items)",
+   "Stoneville, MS (5 items)",
    "Strategic Communications - SCM",
-   "Strategic Communications - SCM (2 items)",
+   "Strategic Communications - SCM (1 items)",
    "Student Affairs - STA",
-   "Student Affairs - STA (14 items)",
+   "Student Affairs - STA (12 items)",
    "Support Staff",
-   "Support Staff (115 items)",
+   "Support Staff (105 items)",
    "TRIO PROGRAM SUPPORT SPECIALIST",
    "Teacher - Head Start",
    "Tennessee (1 items)",
@@ -493,7 +488,7 @@
    "Washington County (1 items)",
    "We're Hiring!"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://job-boards.greenhouse.io/misfitsmarket?departments%5B%5D=4020779003": {
   "company": "Misfits Market",
@@ -505,7 +500,7 @@
    "There are no jobs that fit these filter criteria",
    "website"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.ashbyhq.com/Cheiron": {
   "company": "Cheiron",
@@ -585,7 +580,7 @@
    "\ubc31\uc5d4\ub4dc \uc5d4\uc9c0\ub2c8\uc5b4, Applied Agents (\uc11c\uc6b8)",
    "\ubc31\uc5d4\ub4dc \uc5d4\uc9c0\ub2c8\uc5b4, Applied Agents (\uc11c\uc6b8) Engineering \u2022 Seoul \u2022 Full time \u2022 On-site"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://www.iru.com/company/careers#open-roles": {
   "company": "Iru",
@@ -595,7 +590,7 @@
    "Explore open roles at Iru",
    "We couldn\u2019t load open roles right now. Please check this page later"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://dotlogics.com/careers": {
   "company": "Dotlogics",
@@ -621,7 +616,7 @@
    "You collaborate with senior creatives, engineers, and strategists who share context, challenge your thinking, and help you grow through real projects.",
    "You will work on real business challenges, not throwaway tasks, helping teams grow and fix what is broken, allowing you to see the direct impact of your work."
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.ashbyhq.com/kepler-ai?departmentId=0794cbb8-7fca-48dc-b655-feb8cb73cf13": {
   "company": "Kepler",
@@ -645,7 +640,7 @@
    "Machine Learning Engineer Engineering \u2022 New York City \u2022 Full time \u2022 On-site $200K \u2013 $280K \u2022 Offers Equity",
    "Open Positions (5)"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000": {
   "company": "M&T",
@@ -740,7 +735,7 @@
    "Growth \u2022 New York City \u2022 Full time \u2022 On-site",
    "Open Positions (3)"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://ryancompanies.wd5.myworkdayjobs.com/en-US/ryancompanies": {
   "company": "Ryan",
@@ -838,73 +833,73 @@
    "Smart Contract Engineer",
    "Smart Contract Engineer Engineering \u2022 In-Person or Remote | NYC Preferred \u2022 Full time \u2022 Hybrid"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.universityofcalifornia.edu/site/advancedsearch?keywords=&Campus%5Bcampus_id%5D=&multiple_locations=0&search=": {
   "company": "UCLA",
   "items": [
-   "(CLS) Point of Care Coordinator - Lab Point of Car",
-   "(NP) Nurse Practitioner - Lung Transplant",
-   "(RN) Registered Nurse - Interventional Radiology",
-   "(RN) Registered Nurse - Oncology Clinics",
-   "(RN) Registered Nurse - Per Diem, EC Endoscopy",
+   "(CNS/CNE) Specialist/Educator",
+   "(RN) Assistant Nurse Manager - IR",
    "(active) page 1",
-   "Administrative Assistant 3",
-   "Administrative Services Coordinator",
-   "Animal Health Technician - Emergency/Critical Care (ANML HEALTH TCHN 3)",
+   "4-H Animal & Equine Science Program Coordinator - Davis, CA, Job ID 90489",
+   "4-H Program Coordinator - Davis, CA, Job ID 90488",
+   "Administrative Assistant II, Outpatient Burbank Rehab Services",
+   "Bacteriology/Parasitology Technician II (SRA 2 NEX)",
+   "Business Operations Coordinator",
    "Campuses",
+   "Care Coordinator",
+   "Cashier, Per Diem",
+   "Chief Administrative Officer (CAO) Surgery",
    "Job Search",
    "Locations",
    "Medical Centers",
    "Next",
    "Other",
-   "STERILE PROCESSING TCHN 3",
    "Scroll to search form",
    "Search Results",
    "See UCSD Job Bulletin for description",
-   "Share (CLS) Point of Care Coordinator - Lab Point of Car by email",
-   "Share (CLS) Point of Care Coordinator - Lab Point of Car on Social Media",
-   "Share (NP) Nurse Practitioner - Lung Transplant by email",
-   "Share (NP) Nurse Practitioner - Lung Transplant on Social Media",
-   "Share (RN) Registered Nurse - Interventional Radiology by email",
-   "Share (RN) Registered Nurse - Interventional Radiology on Social Media",
-   "Share (RN) Registered Nurse - Oncology Clinics by email",
-   "Share (RN) Registered Nurse - Oncology Clinics on Social Media",
-   "Share (RN) Registered Nurse - Per Diem, EC Endoscopy by email",
-   "Share (RN) Registered Nurse - Per Diem, EC Endoscopy on Social Media",
-   "Share Administrative Assistant 3 by email",
-   "Share Administrative Assistant 3 on Social Media",
-   "Share Administrative Services Coordinator by email",
-   "Share Administrative Services Coordinator on Social Media",
-   "Share Animal Health Technician - Emergency/Critical Care (ANML HEALTH TCHN 3) by email",
-   "Share Animal Health Technician - Emergency/Critical Care (ANML HEALTH TCHN 3) on Social Media",
-   "Share STERILE PROCESSING TCHN 3 by email",
-   "Share STERILE PROCESSING TCHN 3 on Social Media",
-   "Share TEMPORARY PROJECT POLICY ANALYST 3 by email",
-   "Share TEMPORARY PROJECT POLICY ANALYST 3 on Social Media",
-   "TEMPORARY PROJECT POLICY ANALYST 3",
-   "View full (CLS) Point of Care Coordinator - Lab Point of Car job description at",
-   "View full (NP) Nurse Practitioner - Lung Transplant job description at",
-   "View full (RN) Registered Nurse - Interventional Radiology job description at",
-   "View full (RN) Registered Nurse - Oncology Clinics job description at",
-   "View full (RN) Registered Nurse - Per Diem, EC Endoscopy job description at",
-   "View full Administrative Assistant 3 job description at",
-   "View full Administrative Services Coordinator job description at",
-   "View full Animal Health Technician - Emergency/Critical Care (ANML HEALTH TCHN 3) job description at",
-   "View full STERILE PROCESSING TCHN 3 job description at",
-   "View full TEMPORARY PROJECT POLICY ANALYST 3 job description at",
+   "Share (CNS/CNE) Specialist/Educator by email",
+   "Share (CNS/CNE) Specialist/Educator on Social Media",
+   "Share (RN) Assistant Nurse Manager - IR by email",
+   "Share (RN) Assistant Nurse Manager - IR on Social Media",
+   "Share 4-H Animal & Equine Science Program Coordinator - Davis, CA, Job ID 90489 by email",
+   "Share 4-H Animal & Equine Science Program Coordinator - Davis, CA, Job ID 90489 on Social Media",
+   "Share 4-H Program Coordinator - Davis, CA, Job ID 90488 by email",
+   "Share 4-H Program Coordinator - Davis, CA, Job ID 90488 on Social Media",
+   "Share Administrative Assistant II, Outpatient Burbank Rehab Services by email",
+   "Share Administrative Assistant II, Outpatient Burbank Rehab Services on Social Media",
+   "Share Bacteriology/Parasitology Technician II (SRA 2 NEX) by email",
+   "Share Bacteriology/Parasitology Technician II (SRA 2 NEX) on Social Media",
+   "Share Business Operations Coordinator by email",
+   "Share Business Operations Coordinator on Social Media",
+   "Share Care Coordinator by email",
+   "Share Care Coordinator on Social Media",
+   "Share Cashier, Per Diem by email",
+   "Share Cashier, Per Diem on Social Media",
+   "Share Chief Administrative Officer (CAO) Surgery by email",
+   "Share Chief Administrative Officer (CAO) Surgery on Social Media",
+   "View full (CNS/CNE) Specialist/Educator job description at",
+   "View full (RN) Assistant Nurse Manager - IR job description at",
+   "View full 4-H Animal & Equine Science Program Coordinator - Davis, CA, Job ID 90489 job description at",
+   "View full 4-H Program Coordinator - Davis, CA, Job ID 90488 job description at",
+   "View full Administrative Assistant II, Outpatient Burbank Rehab Services job description at",
+   "View full Bacteriology/Parasitology Technician II (SRA 2 NEX) job description at",
+   "View full Business Operations Coordinator job description at",
+   "View full Care Coordinator job description at",
+   "View full Cashier, Per Diem job description at",
+   "View full Chief Administrative Officer (CAO) Surgery job description at",
    "[ + select multiple locations ]",
    "page 2",
    "page 3",
    "page 4",
    "page 5"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobsportal.ucr.edu/jobs?_gl=1*1pjo8xr*_ga*MTUxNzY4MDMwMC4xNzIxMTg3NjEx*_ga_S8BZQKWST2*MTcyNDc4MDY2My4xMTUuMS4xNzI0NzgxMjYyLjAuMC4w*_gcl_aw*R0NMLjE3MjQxNzEyODguRUFJYUlRb2JDaE1JdTZxRTQ4LVc5d0lWT0NpdEJoMWo2Z1Q1RUFBWUFTQUFFZ0w4c2ZEX0J3RQ..*_gcl_au*ODU4ODYzMDk2LjE3MjQxNzEyODg.*_ga_Z1RGSBHBF7*MTcyNDc4MDY2My4xMTYuMS4xNzI0NzgxMjYyLjAuMC4w": {
   "company": "UC Riverside",
   "items": [],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://careers.ignitetech.ai/jobs#jobs": {
   "company": "Khoros",
@@ -913,7 +908,7 @@
    "Find a role that fits you",
    "No open positions right now, but check back soon."
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://www.wheel.com/careers": {
   "company": "Wheel",
@@ -949,7 +944,7 @@
    "Working at Wheel",
    "info@wheel.com"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.lever.co/artera-2": {
   "company": "Artera",
@@ -1002,14 +997,14 @@
    "Strategy & GTM",
    "Strategy & GTM Product Marketing"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://www.twelvelabs.io/careers#joblist": {
   "company": "TwelveLabs",
   "items": [
    "See yourself in one of our open roles."
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.gem.com/unsiloed-ai": {
   "company": "Unsiloed AI",
@@ -1018,12 +1013,12 @@
    "Founding ML Researcher San Francisco \u2022 In office",
    "Founding Software Engineer - Backend and Infrastructure San Francisco \u2022 In office"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://phantom.com/careers#open-positions": {
   "company": "Phantom",
   "items": [],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://job-boards.greenhouse.io/lilasciences?departments%5B%5D=4022721009&departments%5B%5D=4011901009": {
   "company": "Lila Sciences",
@@ -1110,7 +1105,7 @@
    "Technical Program Manager, AI Data",
    "Technical Program Manager, AI Data Cambridge, MA USA; San Francisco, CA USA"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://job-boards.greenhouse.io/vacationinc": {
   "company": "Vacation",
@@ -1131,12 +1126,84 @@
    "Retail Sales Analyst New Remote",
    "Sales"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://www.actively.ai/careers#open-positions": {
   "company": "Actively AI",
-  "items": [],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "items": [
+   "$68M raised",
+   "$68M raised from Bain Capital Ventures, TCV, First Round Capital and First Harmonic.",
+   "01 Emotional intelligence Training emotional intelligence and EQ into models.",
+   "01 Work from first principles",
+   "02 RL for non-verifiable domains Hillclimbing on tasks with no \u00e2\u0080\u0098verifiable\u00e2\u0080\u0099 answer.",
+   "02 Turn up the intensity",
+   "03 Get it over the finish line",
+   "03 Persistent agents Persistent, long-running, goal-directed agents.",
+   "04 Find the 10x",
+   "04 Large-scale agents Scaling proactive agents across millions of accounts and petabytes of data.",
+   "05 Drive real customer value",
+   "05 Next-gen CRM Agent Memory as the new system of record.",
+   "06 Take pictures!",
+   "Agent Memory as the new system of record",
+   "Agent Memory as the new system of record.",
+   "Agents",
+   "Agents Goal Engineering: LangChain and Actively",
+   "All open roles",
+   "Bain Capital Ventures \u00c2\u00b7 TCV \u00c2\u00b7 First Round Capital \u00c2\u00b7 First Harmonic",
+   "Benchmark",
+   "Benchmark Measuring AI performance on revenue-generating work",
+   "Building frontier AI to help companies grow revenue",
+   "Careers",
+   "ChatGPT for Sales, the OpenAI Agents SDK, and Claude Managed Agents.",
+   "Drive real customer value",
+   "Emotional intelligence",
+   "Find the 10x",
+   "Founded by Stanford AI researchers . Backed by elite investors like Bain Capital Ventures . The team comes from Stanford, Harvard, CMU, Google, and Instacart .",
+   "Founded by Stanford AI researchers. Backed by elite investors like Bain Capital Ventures. The team comes from Stanford, Harvard, CMU, Google, and Instacart.",
+   "Get it over the finish line",
+   "Goal Engineering: LangChain and Actively",
+   "Hillclimbing on tasks with no \u00e2\u0080\u0098verifiable\u00e2\u0080\u0099 answer",
+   "Hillclimbing on tasks with no \u00e2\u0080\u0098verifiable\u00e2\u0080\u0099 answer.",
+   "How we work",
+   "Interesting problems we\u00e2\u0080\u0099re working on",
+   "Introducing ACT-1, the best model for sales tasks",
+   "It\u00e2\u0080\u0099s time to turn tokens into revenue",
+   "Large-scale agents",
+   "Launch partner ChatGPT for Sales and the OpenAI Agents SDK",
+   "LinkedIn Top Startups 2026",
+   "LinkedIn Top Startups 2026 \u00c2\u00b7 Launch partner for ChatGPT for Sales and the OpenAI Agents SDK",
+   "Measuring AI performance on revenue-generating work",
+   "Model",
+   "Model Introducing ACT-1, the best model for sales tasks",
+   "New York and San Francisco",
+   "Next-gen CRM",
+   "Open roles",
+   "OpenAI and Anthropic launch partners",
+   "Persistent agents",
+   "Persistent, long-running, goal-directed agents",
+   "Persistent, long-running, goal-directed agents.",
+   "RL for non-verifiable domains",
+   "Request a demo",
+   "Research",
+   "Sales is 1 in 12 jobs in the US. We train models for that work and run them as agents inside revenue teams.",
+   "Scaling proactive agents across millions of accounts and petabytes of data",
+   "Scaling proactive agents across millions of accounts and petabytes of data.",
+   "See all research",
+   "See open roles",
+   "Stanford AI researchers",
+   "Take pictures!",
+   "The team",
+   "The work",
+   "Top 50 U.S. startups on the rise.",
+   "Top Startups 2026",
+   "Training emotional intelligence and EQ into models",
+   "Training emotional intelligence and EQ into models.",
+   "Turn up the intensity",
+   "We are building a model factory to power the largest category of knowledge work",
+   "Who you would work with",
+   "Work from first principles"
+  ],
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.ashbyhq.com/typesafe-ai?utm_source=QLrx0vq4BW": {
   "company": "Typesafe AI",
@@ -1197,7 +1264,7 @@
    "Visual Designer Design \u2022 San Francisco Office \u2022 Full time \u2022 On-site",
    "We\u2019re an AI lab building intelligence beyond chat: AI designed to work inside software and power real-world automation"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://www.moveworks.com/us/en/company/careers#open-roles": {
   "company": "Move Works",
@@ -1386,7 +1453,7 @@
    "U.S. Government \u2022 Washington, D.C. \u2022 Full time \u2022 On-site",
    "accommodations@reflection.ai"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn": {
   "company": "University of Rochester",
@@ -1461,42 +1528,41 @@
  "https://litera.wd12.myworkdayjobs.com/en-US/Litera_Careers": {
   "company": "Litera",
   "items": [
-   "1 - 20 of 41 jobs",
-   "41 JOBS FOUND",
+   "1 - 20 of 40 jobs",
+   "40 JOBS FOUND",
    "About Us",
    "Account Management - International CORP",
-   "Account Management - International CORP locations UK-London-Office time type Full time posted on Posted Today R-501503",
+   "Account Management - International CORP locations UK-London-Office time type Full time posted on Posted Yesterday R-501503",
    "Account Manager",
-   "Account Manager locations UK-London-Office time type Full time posted on Posted Today R-501510",
-   "Account Manager locations USA time type Full time posted on Posted Today R-501511",
+   "Account Manager locations UK-London-Office time type Full time posted on Posted Yesterday R-501510",
+   "Account Manager locations USA time type Full time posted on Posted Yesterday R-501511",
    "Associate Software Engineer",
-   "Associate Software Engineer locations Denver, CO time type Full time posted on Posted 5 Days Ago R-501347",
+   "Associate Software Engineer locations Denver, CO time type Full time posted on Posted Yesterday R-501347",
    "Data Engineer",
-   "Data Engineer locations Denver, CO time type Full time posted on Posted 14 Days Ago R-501477",
+   "Data Engineer locations Denver, CO time type Full time posted on Posted 15 Days Ago R-501477",
    "Director, Product Operations",
-   "Director, Product Operations locations 2 Locations time type Full time posted on Posted 3 Days Ago R-501306",
+   "Director, Product Operations locations 2 Locations time type Full time posted on Posted 4 Days Ago R-501306",
    "Enterprise Account Executive",
-   "Enterprise Account Executive locations USA - New Jersey time type Full time posted on Posted Today R-501506",
+   "Enterprise Account Executive locations USA - New Jersey time type Full time posted on Posted Yesterday R-501506",
    "Follow Us",
-   "Instructional Design Specialist",
-   "Instructional Design Specialist locations 3 Locations time type Full time posted on Posted 4 Days Ago R-501448",
    "Integration Engineer",
-   "Integration Engineer locations 3 Locations time type Full time posted on Posted 3 Days Ago R-501459",
-   "Integration Engineer locations Raleigh, NC time type Full time posted on Posted 3 Days Ago R-501458",
+   "Integration Engineer locations 3 Locations time type Full time posted on Posted 4 Days Ago R-501459",
+   "Integration Engineer locations Raleigh, NC time type Full time posted on Posted 4 Days Ago R-501458",
    "International Customer Adoption Manager",
-   "International Customer Adoption Manager locations Australia-Sydney-Office time type Full time posted on Posted 13 Days Ago R-501462",
-   "International Customer Adoption Manager locations UK-London-Office time type Full time posted on Posted 20 Days Ago R-501461",
+   "International Customer Adoption Manager locations Australia-Sydney-Office time type Full time posted on Posted 14 Days Ago R-501462",
+   "Product Manager - Lito AI Platform",
+   "Product Manager - Lito AI Platform locations 2 Locations time type Full time posted on Posted Today R-501476",
    "R-501306",
    "R-501347",
+   "R-501348",
    "R-501365",
-   "R-501409",
-   "R-501448",
    "R-501458",
    "R-501459",
-   "R-501461",
    "R-501462",
+   "R-501476",
    "R-501477",
    "R-501486",
+   "R-501487",
    "R-501495",
    "R-501496",
    "R-501497",
@@ -1507,22 +1573,24 @@
    "R-501510",
    "R-501511",
    "Sales - NA Corporate - BDR",
-   "Sales - NA Corporate - BDR locations USA time type Full time posted on Posted Today R-501501",
+   "Sales - NA Corporate - BDR locations USA time type Full time posted on Posted Yesterday R-501501",
    "Sales Development Representative - Outbound",
-   "Sales Development Representative - Outbound locations UK-London-Office time type Full time posted on Posted Today R-501496",
-   "Sales Development Representative - Outbound locations UK-London-Office time type Full time posted on Posted Today R-501497",
-   "Sales Development Representative - Outbound locations USA time type Full time posted on Posted Today R-501495",
+   "Sales Development Representative - Outbound locations UK-London-Office time type Full time posted on Posted Yesterday R-501496",
+   "Sales Development Representative - Outbound locations UK-London-Office time type Full time posted on Posted Yesterday R-501497",
+   "Sales Development Representative - Outbound locations USA time type Full time posted on Posted Yesterday R-501495",
+   "Security Engineer",
+   "Security Engineer locations Denver, CO time type Full time posted on Posted Yesterday R-501487",
    "Senior Software Engineer",
-   "Senior Software Engineer locations Denver, CO time type Full time posted on Posted 17 Days Ago R-501409",
+   "Senior Software Engineer locations Denver, CO time type Full time posted on Posted Yesterday R-501348",
    "Senior Technical Project Manager",
-   "Senior Technical Project Manager locations Denver, CO time type Full time posted on Posted 5 Days Ago R-501365",
+   "Senior Technical Project Manager locations Denver, CO time type Full time posted on Posted 6 Days Ago R-501365",
    "Skip to main content",
    "Solutions Engineer",
-   "Solutions Engineer locations UK-London-Office time type Full time posted on Posted Today R-501500",
+   "Solutions Engineer locations UK-London-Office time type Full time posted on Posted Yesterday R-501500",
    "Territory Account Executive",
-   "Territory Account Executive locations USA posted on Posted 10 Days Ago R-501486"
+   "Territory Account Executive locations USA posted on Posted 11 Days Ago R-501486"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US": {
   "company": "BofA",
@@ -1609,8 +1677,8 @@
    "Berlin, Berlin, Germany",
    "Boston, Massachusetts, United States",
    "Channel Sales Engineer",
-   "Channel Sales Engineer - EMEA New",
-   "Channel Sales Engineer - EMEA New Berlin, Berlin, Germany",
+   "Channel Sales Engineer - EMEA",
+   "Channel Sales Engineer - EMEA Berlin, Berlin, Germany",
    "Channel Sales Engineer New York, New York, United States; San Francisco, California, United States",
    "Chicago, Illinois, United States",
    "Create a Job Alert",
@@ -1632,8 +1700,6 @@
    "Executive Assistant (Co-founder Office) Berlin, Berlin, Germany",
    "Field Marketing Manager - EMEA",
    "Field Marketing Manager - EMEA Berlin, Berlin, Germany",
-   "Forward Deployed Engineer",
-   "Forward Deployed Engineer Tel Aviv-Yafo, Tel Aviv District, Israel",
    "Forward Deployed Product Strategist",
    "Forward Deployed Product Strategist Chicago, Illinois, United States",
    "Founders Associate (Co-founder Office)",
@@ -1668,6 +1734,8 @@
    "Regional GM - New York (Remote) New York, New York, United States",
    "Regional GM - TLV",
    "Regional GM - TLV Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "Regional Marketing Manager - EMEA New",
+   "Regional Marketing Manager - EMEA New Berlin, Berlin, Germany",
    "Regional VP Sales, West",
    "Sales",
    "Sales Development Representative",
@@ -1677,12 +1745,12 @@
    "Tel Aviv-Yafo, Tel Aviv District, Israel",
    "www.unframe.ai"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003": {
   "company": "cohere",
   "items": [
-   "27 jobs",
+   "28 jobs",
    "AI Engineer II",
    "AI Engineer II United States",
    "Applied Scientist",
@@ -1732,8 +1800,10 @@
    "Sr. Clinical Informaticist United States",
    "Sr. Data Scientist New",
    "Sr. Data Scientist New United States",
-   "Sr. Forward Deployed Engineer New",
-   "Sr. Forward Deployed Engineer New United States",
+   "Sr. Forward Deployed Engineer",
+   "Sr. Forward Deployed Engineer United States",
+   "Sr. Product Manager",
+   "Sr. Product Manager United States",
    "Sr. Software Engineer, Data Platform",
    "Sr. Software Engineer, Data Platform United States",
    "Sr.AI Engineer",
@@ -1750,7 +1820,7 @@
    "Staff Software Engineer, Integration Hyderabad, Telangana, India",
    "United States"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://www.abaka.ai/careers": {
   "company": "Abaka",
@@ -1780,23 +1850,19 @@
    "Support You to Do Your Best Work",
    "What Excites You About Abaka AI"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://careers.yale.edu/us/en/search-results": {
   "company": "yale",
   "items": [
    "Search Results"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://credit-mgmt.com/index.php/positions/": {
   "company": "Credit Management",
-  "items": [
-   "Build Your Future at Credit Management",
-   "Learn about our culture.",
-   "WATCH VIDEO"
-  ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "items": [],
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d": {
   "company": "Mimecast",
@@ -1893,7 +1959,7 @@
    "Talent Pool Seattle, WA",
    "Transformation"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f": {
   "company": "Clair Health",
@@ -1948,15 +2014,11 @@
    "Social Media Creative (Contract)",
    "Social Media Creative (Contract) Marketing \u2022 New York City \u2022 Contract \u2022 On-site $50 \u2013 $125 per hour"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.ashbyhq.com/trovy": {
   "company": "Trovy",
   "items": [
-   "Customer Success Associate",
-   "Customer Success Associate Operations \u2022 South Jordan, Utah \u2022 Full time \u2022 On-site",
-   "Customer Success Representative",
-   "Customer Success Representative Operations \u2022 South Jordan, Utah \u2022 Full time \u2022 On-site",
    "Director of Lending Operations",
    "Director of Lending Operations Operations \u2022 South Jordan, Utah \u2022 Full time",
    "Director of Loan Servicing",
@@ -1964,13 +2026,10 @@
    "Legal",
    "Legal \u2022 South Jordan, Utah; New York City \u2022 Full time \u2022 On-site",
    "Marketing",
-   "Marketing \u2022 New York City \u2022 Full time \u2022 On-site",
    "Marketing \u2022 New York City; San Francisco \u2022 Full time \u2022 On-site",
-   "Mortgage Loan Originator",
-   "Mortgage Loan Originator Operations \u2022 South Jordan, Utah \u2022 Full time \u2022 On-site",
    "Mortgage Underwriter",
    "Mortgage Underwriter Operations \u2022 South Jordan, Utah; New York City \u2022 Full time \u2022 On-site",
-   "Open Positions (11)",
+   "Open Positions (7)",
    "Operations",
    "Operations \u2022 South Jordan, Utah \u2022 Full time",
    "Operations \u2022 South Jordan, Utah \u2022 Full time \u2022 On-site",
@@ -1984,11 +2043,9 @@
    "Senior Product Manager, Payments & Lending",
    "Senior Product Manager, Payments & Lending Product \u2022 New York City \u2022 Full time \u2022 On-site",
    "Senior Regulatory & Product Counsel",
-   "Senior Regulatory & Product Counsel Legal \u2022 South Jordan, Utah; New York City \u2022 Full time \u2022 On-site",
-   "VP, Marketing",
-   "VP, Marketing Marketing \u2022 New York City \u2022 Full time \u2022 On-site"
+   "Senior Regulatory & Product Counsel Legal \u2022 South Jordan, Utah; New York City \u2022 Full time \u2022 On-site"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://forgepoint.ai/careers#open-roles": {
   "company": "ForgePoint",
@@ -1998,7 +2055,7 @@
    "Loading open roles\u2026",
    "View roles on Ashby \u2197"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.ashbyhq.com/partiful": {
   "company": "Partiful",
@@ -2028,8 +2085,8 @@
    "Strategic Accounts Lead Growth \u2022 New York, NY; Los Angeles, CA; Remote, US \u2022 Full time \u2022 Hybrid",
    "Support",
    "Support \u2022 New York, NY \u2022 Full time \u2022 Hybrid",
-   "\ud83c\udfa8 Product Designer (Opportunistic)",
-   "\ud83c\udfa8 Product Designer (Opportunistic) Design \u2022 New York, NY \u2022 Full time",
+   "\ud83c\udfa8 Product Designer",
+   "\ud83c\udfa8 Product Designer Design \u2022 New York, NY \u2022 Full time",
    "\ud83d\udcf1 App Infrastructure (React Native) Engineer",
    "\ud83d\udcf1 App Infrastructure (React Native) Engineer Engineering \u2022 New York, NY \u2022 Full time \u2022 Hybrid",
    "\ud83d\udd2e Product Engineer (Full Stack)",
@@ -2041,7 +2098,7 @@
    "\ud83e\uddbe Head of Engineering",
    "\ud83e\uddbe Head of Engineering Engineering \u2022 New York, NY \u2022 Full time \u2022 On-site"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.ashbyhq.com/socket": {
   "company": "Socket",
@@ -2095,7 +2152,9 @@
    "Manager, TAM Team Customer Success \u2022 United States; Canada \u2022 Full time \u2022 Remote",
    "Manager, Technical Account Teams (Europe)",
    "Manager, Technical Account Teams (Europe) Customer Success \u2022 United Kingdom; Denmark; Remote \u2022 Full time \u2022 Remote",
-   "Open Positions (26)",
+   "Open Positions (27)",
+   "Research Engineer",
+   "Research Engineer Socket Labs \u2022 United States \u2022 Full time \u2022 Remote",
    "Research Intern",
    "Research Intern Socket Labs \u2022 United States \u2022 Full time \u2022 Remote",
    "Sales Development Representative",
@@ -2141,7 +2200,7 @@
    "Threat Researcher",
    "Threat Researcher Threat Intel \u2022 United States \u2022 Full time \u2022 Remote"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://www.paraform.com/careers#job-listings": {
   "company": "Paraform",
@@ -2155,7 +2214,7 @@
    "People 1 role",
    "Talent 4 roles"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://www.andera.ai/careers": {
   "company": "Andera",
@@ -2175,7 +2234,7 @@
    "Read on Axios Read about our $37M raise on Axios",
    "That is why we are building Andera."
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://www.herosafety.com/about": {
   "company": "Hero",
@@ -2236,7 +2295,7 @@
    "What You'll Do:",
    "jobs@herosafety.com"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://factory.com/company#careers": {
   "company": "Factory AI",
@@ -2248,23 +2307,22 @@
    "Engineering",
    "Engineering Software Engineer, AI San Francisco, CA - Full time Apply",
    "Engineering Software Engineer, Data San Francisco, CA - Full time Apply",
+   "IT Engineer",
    "Infrastructure Engineer",
    "Job Openings",
    "Join us",
    "Member of Deployment Staff",
    "New Deployment Member of Deployment Staff San Francisco, CA or Singapore or New York, NY or London, UK or Washington, DC or Australia - Full time Apply",
+   "New Engineering IT Engineer San Francisco, CA - Full time Apply",
    "New Engineering Infrastructure Engineer San Francisco, CA - Full time Apply",
    "New Engineering Software Engineer, Data and AI San Francisco, CA - Full time Apply",
-   "New Engineering Software Engineer, Federal San Francisco, CA or Washington, DC - Full time Apply",
    "San Francisco, CA - Full time",
    "San Francisco, CA or Singapore or New York, NY or London, UK or Washington, DC or Australia - Full time",
-   "San Francisco, CA or Washington, DC - Full time",
    "Software Engineer, AI",
    "Software Engineer, Data",
-   "Software Engineer, Data and AI",
-   "Software Engineer, Federal"
+   "Software Engineer, Data and AI"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.ashbyhq.com/EliseAI?departmentId=c812572c-b242-48d6-8a07-64bae44f5b85": {
   "company": "EliseAI",
@@ -2297,7 +2355,7 @@
    "Staff Software Engineer Engineering \u2022 New York City \u2022 Full time \u2022 On-site",
    "Staff Software Engineer Engineering \u2022 San Francisco \u2022 Full time \u2022 On-site"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.ashbyhq.com/rilla?departmentId=2d158596-24ab-4740-aeea-3f7ec10bc6c2": {
   "company": "Rilla",
@@ -2322,7 +2380,7 @@
    "Staff Software Engineer",
    "Staff Software Engineer Engineering \u2022 New York City \u2022 Full time \u2022 On-site"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.gem.com/obin-ai": {
   "company": "Obin",
@@ -2349,7 +2407,7 @@
    "Support Engineer, AI Services NYC-Metro \u2022 In office",
    "Technical Project Manager NYC-Metro \u2022 Hybrid"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://job-boards.greenhouse.io/lightningai?departments%5B%5D=4038991003": {
   "company": "Lightning AI",
@@ -2375,7 +2433,7 @@
    "Senior Software Engineer, Agents London, England, United Kingdom; New York, New York, United States; San Francisco, California, United States",
    "We operate globally in New York City, San Francisco, Seattle, and London, and is backed by Coatue, Index Ventures, Bain Capital Ventures, and Firstminute."
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  },
  "https://jobs.ashbyhq.com/permitflow?departmentId=d33195eb-8978-4439-abc6-5a8a072de808": {
   "company": "PermitFlow",
@@ -2387,6 +2445,6 @@
    "Principal Software Engineer, Platform",
    "Principal Software Engineer, Platform Engineering \u2022 New York City, NY; Remote \u2022 Full time \u2022 Remote $250K \u2013 $300K \u2022 Offers Equity \u2022 Offers Bonus"
   ],
-  "checked": "2026-12-21T11:50:11.018453-08:00"
+  "checked": "2026-12-22T09:35:13.331714-08:00"
  }
 }
