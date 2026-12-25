@@ -1,5 +1,45 @@
 [
  {
+  "checked": "2026-12-25T09:15:01.833169-08:00",
+  "findings": [
+   {
+    "company": "Move Works",
+    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Staff Software Engineer, Developer Experience \u2014 Moveworks",
+      "loc": "Mountain View",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   },
+   {
+    "company": "Gradial",
+    "url": "https://job-boards.greenhouse.io/gradial?gh_src=bh1uowf59us",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Software Engineer, AI Agents",
+      "loc": "Seattle, WA",
+      "ok": "match",
+      "score": 3
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers",
+   "M&T: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000\", waiting until \"networkidle\"\n",
+   "Unsiloed AI: 503 Server Error: Service Unavailable for url: https://jobs.gem.com/unsiloed-ai",
+   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n",
+   "Obin: 503 Server Error: Service Unavailable for url: https://jobs.gem.com/obin-ai"
+  ]
+ },
+ {
   "checked": "2026-12-24T09:17:27.649384-08:00",
   "findings": [],
   "errors": [
@@ -182,42 +222,6 @@
   "errors": [
    "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers",
    "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n"
-  ]
- },
- {
-  "checked": "2026-12-18T08:16:23.397768-08:00",
-  "findings": [
-   {
-    "company": "Gradial",
-    "url": "https://job-boards.greenhouse.io/gradial?gh_src=bh1uowf59us",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Software Engineer, AI Agents New",
-      "loc": "Seattle, WA",
-      "ok": "match",
-      "score": 3
-     }
-    ]
-   },
-   {
-    "company": "Factory AI",
-    "url": "https://factory.com/company#careers",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Infrastructure Engineer",
-      "loc": "San Francisco, CA",
-      "ok": "match",
-      "score": 2
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers"
   ]
  }
 ]
