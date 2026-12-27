@@ -1,5 +1,30 @@
 [
  {
+  "checked": "2026-12-27T08:58:55.981231-08:00",
+  "findings": [
+   {
+    "company": "Move Works",
+    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Sr. Software Engineer, Fullstack - Moveworks",
+      "loc": "Mountain View",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers",
+   "Unsiloed AI: 503 Server Error: Service Unavailable for url: https://jobs.gem.com/unsiloed-ai",
+   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n",
+   "Obin: 503 Server Error: Service Unavailable for url: https://jobs.gem.com/obin-ai"
+  ]
+ },
+ {
   "checked": "2026-12-26T08:28:07.143014-08:00",
   "findings": [
    {
@@ -205,28 +230,6 @@
   "errors": [
    "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers",
    "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n"
-  ]
- },
- {
-  "checked": "2026-12-20T07:42:08.377692-08:00",
-  "findings": [
-   {
-    "company": "Move Works",
-    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Sr. Software Engineer, Fullstack - Moveworks",
-      "loc": "Mountain View",
-      "ok": "match",
-      "score": 1
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers"
   ]
  }
 ]
