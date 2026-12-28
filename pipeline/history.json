@@ -1,5 +1,30 @@
 [
  {
+  "checked": "2026-12-28T12:50:31.075440-08:00",
+  "findings": [
+   {
+    "company": "Move Works",
+    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Staff Software Engineer, Developer Experience \u2014 Moveworks",
+      "loc": "Mountain View",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "M&T: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000\", waiting until \"networkidle\"\n",
+   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n",
+   "BofA: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US\", waiting until \"networkidle\"\n",
+   "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n"
+  ]
+ },
+ {
   "checked": "2026-12-27T08:58:55.981231-08:00",
   "findings": [
    {
@@ -185,51 +210,6 @@
    "BofA: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US\", waiting until \"networkidle\"\n",
    "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n",
    "Clair Health: 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/clair-health-inc-4e0ff175-30cb-432e-87e7-97b74fdd8b4f"
-  ]
- },
- {
-  "checked": "2026-12-21T11:50:11.018453-08:00",
-  "findings": [
-   {
-    "company": "M&T",
-    "url": "https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000",
-    "first": false,
-    "emails": [
-     "careersitesupport@mtb.com"
-    ],
-    "items": [
-     {
-      "title": "Senior Software Engineer - Payment Technology",
-      "loc": "Buffalo, NY",
-      "ok": "match",
-      "score": 1
-     }
-    ]
-   },
-   {
-    "company": "Lightning AI",
-    "url": "https://job-boards.greenhouse.io/lightningai?departments%5B%5D=4038991003",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "AI Stack Principal Software Engineer",
-      "loc": "Seattle, Washington, United States",
-      "ok": "match",
-      "score": 3
-     },
-     {
-      "title": "Senior Software Engineer",
-      "loc": "New York, New York, United States",
-      "ok": "match",
-      "score": 1
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers",
-   "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n"
   ]
  }
 ]
