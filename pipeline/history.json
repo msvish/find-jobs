@@ -1,5 +1,110 @@
 [
  {
+  "checked": "2026-12-30T14:00:19.034811-08:00",
+  "findings": [
+   {
+    "company": "M&T",
+    "url": "https://mtb.wd5.myworkdayjobs.com/en-US/MTB?jobFamily=e8f67fb24d7c10020c42cd74a1470000",
+    "first": false,
+    "emails": [
+     "careersitesupport@mtb.com"
+    ],
+    "items": [
+     {
+      "title": "Software Engineer - Oracle Cloud Applications",
+      "loc": "Buffalo, NY",
+      "ok": "match",
+      "score": 2
+     },
+     {
+      "title": "Software Engineer - Liquidity Reporting",
+      "loc": "Buffalo, NY",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   },
+   {
+    "company": "Move Works",
+    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Staff Software Engineer ,Search Infrastructure - Moveworks",
+      "loc": "Mountain View",
+      "ok": "match",
+      "score": 2
+     }
+    ]
+   },
+   {
+    "company": "cohere",
+    "url": "https://job-boards.greenhouse.io/coherehealth?departments%5B%5D=4091050003",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Data Scientist New",
+      "loc": "United States",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   },
+   {
+    "company": "CLeNET",
+    "url": "https://apply.workable.com/cienet/",
+    "first": true,
+    "emails": [],
+    "items": [
+     {
+      "title": "Lead Software Engineer (Embedded Android Systems)",
+      "loc": "Santa Clara,",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Senior Software Developer - Web Applications",
+      "loc": "Seattle,",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   },
+   {
+    "company": "Cloaked",
+    "url": "https://jobs.ashbyhq.com/cloaked",
+    "first": true,
+    "emails": [],
+    "items": [
+     {
+      "title": "Staff Software Engineer, Voice AI",
+      "loc": "New York, NY",
+      "ok": "match",
+      "score": 3
+     },
+     {
+      "title": "Senior Software Engineer (Full Stack & Backend)",
+      "loc": "New York, NY",
+      "ok": "match",
+      "score": 1
+     },
+     {
+      "title": "Staff Software Engineer (Full Stack & Backend)",
+      "loc": "New York, NY",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Unsiloed AI: 404 Client Error: Not Found for url: https://jobs.gem.com/unsiloed-ai",
+   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n"
+  ]
+ },
+ {
   "checked": "2026-12-29T10:04:20.660735-08:00",
   "findings": [],
   "errors": [
@@ -132,64 +237,6 @@
   "errors": [
    "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers",
    "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n"
-  ]
- },
- {
-  "checked": "2026-12-23T09:21:52.875453-08:00",
-  "findings": [
-   {
-    "company": "Move Works",
-    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
-    "first": false,
-    "emails": [],
-    "items": [
-     {
-      "title": "Staff Software Engineer, Agentic App Platform - Moveworks",
-      "loc": "Mountain View",
-      "ok": "match",
-      "score": 2
-     }
-    ]
-   },
-   {
-    "company": "ForgePoint",
-    "url": "https://forgepoint.ai/careers#open-roles",
-    "first": false,
-    "emails": [
-     "hello@forgepoint.ai"
-    ],
-    "items": [
-     {
-      "title": "Senior Software Engineer",
-      "loc": "New York City",
-      "ok": "match",
-      "score": 1
-     },
-     {
-      "title": "Senior Software Engineer New York City \u2197",
-      "loc": "New York City",
-      "ok": "match",
-      "score": 1
-     },
-     {
-      "title": "Software Engineer",
-      "loc": "New York City",
-      "ok": "match",
-      "score": 1
-     },
-     {
-      "title": "Software Engineer New York City \u2197",
-      "loc": "New York City",
-      "ok": "match",
-      "score": 1
-     }
-    ]
-   }
-  ],
-  "errors": [
-   "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers",
-   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n",
-   "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n"
   ]
  }
 ]
