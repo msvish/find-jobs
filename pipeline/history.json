@@ -1,5 +1,29 @@
 [
  {
+  "checked": "2026-12-31T09:55:41.017156-08:00",
+  "findings": [
+   {
+    "company": "Move Works",
+    "url": "https://www.moveworks.com/us/en/company/careers#open-roles",
+    "first": false,
+    "emails": [],
+    "items": [
+     {
+      "title": "Sr. Software Engineer, Fullstack - Moveworks",
+      "loc": "Mountain View",
+      "ok": "match",
+      "score": 1
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "Ryan: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://ryancompanies.wd5.myworkdayjobs.com/en-US/ryancompanies\", waiting until \"networkidle\"\n",
+   "Unsiloed AI: 404 Client Error: Not Found for url: https://jobs.gem.com/unsiloed-ai",
+   "Mimecast: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://mimecast.wd5.myworkdayjobs.com/en-US/Mimecast-Careers?jobFamilyGroup=6a5e3768b3aa01c38ad4930ff601f90d\", waiting until \"networkidle\"\n"
+  ]
+ },
+ {
   "checked": "2026-12-30T14:00:19.034811-08:00",
   "findings": [
    {
@@ -229,14 +253,6 @@
    "Unsiloed AI: 503 Server Error: Service Unavailable for url: https://jobs.gem.com/unsiloed-ai",
    "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n",
    "Obin: 503 Server Error: Service Unavailable for url: https://jobs.gem.com/obin-ai"
-  ]
- },
- {
-  "checked": "2026-12-24T09:17:27.649384-08:00",
-  "findings": [],
-  "errors": [
-   "Rotto: 404 Client Error: Not Found for url: https://rotto.com/careers",
-   "University of Rochester: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://rochester.wd5.myworkdayjobs.com/en-US/UR_Staff?source=LinkedIn\", waiting until \"networkidle\"\n"
   ]
  }
 ]
